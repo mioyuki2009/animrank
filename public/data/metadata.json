@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:26:48.069Z",
+  "generatedAt": "2026-12-08T14:25:11.544Z",
   "algorithmVersion": "1.1.0",
   "minimumSources": 1,
   "staleAfterDays": 14,
@@ -16,35 +16,35 @@
     "discoverySources": {
       "anime:anilist": "ok",
       "anime:mal": "error",
-      "anime:bangumi": "partial",
+      "anime:bangumi": "ok",
       "anime:wikidata": "ok",
       "anime:anilist-resolver": "partial",
-      "anime:bangumi-resolver": "error",
+      "anime:bangumi-resolver": "ok",
       "manga:anilist": "ok",
       "manga:mal": "error",
       "manga:bangumi": "ok",
       "manga:wikidata": "ok",
       "manga:anilist-resolver": "error",
-      "manga:bangumi-resolver": "partial"
+      "manga:bangumi-resolver": "ok"
     },
-    "discoveryErrors": 8,
+    "discoveryErrors": 5,
     "mappingsAdded": {
-      "wikidata": 88,
-      "anilist": 2,
-      "bangumi": 14
+      "wikidata": 241,
+      "anilist": 3,
+      "bangumi": 100
     }
   },
   "commercial": {
     "sources": {
       "mangaCodexManga": {
         "status": "partial",
-        "received": 114,
+        "received": 116,
         "pages": 4,
         "message": "detail https://mangacodex.com/manga/excuse-me-dentist%20-its-touching-me?hist_tab=circulation: Unable to fetch https://mangacodex.com/manga/excuse-me-dentist%20-its-touching-me?hist_tab=circulation: 403 Forbidden"
       },
       "mangaCodexAnime": {
         "status": "ok",
-        "received": 79,
+        "received": 82,
         "pages": 62,
         "message": null
       },
@@ -55,7 +55,7 @@
       },
       "mangaWiki": {
         "status": "ok",
-        "received": 31,
+        "received": 34,
         "message": null
       },
       "animeWiki": {
@@ -65,18 +65,18 @@
       },
       "animeArchive": {
         "status": "ok",
-        "received": 60,
+        "received": 57,
         "message": null
       },
       "animeAnnual": {
         "status": "ok",
-        "received": 15,
+        "received": 20,
         "message": null
       }
     },
     "inheritedEditions": 0,
     "coverage": {
-      "anime": 94,
+      "anime": 98,
       "manga": 124
     }
   },
@@ -90,27 +90,27 @@
   },
   "sources": {
     "bangumi": {
-      "status": "partial",
+      "status": "ok",
       "via": "catalog discovery + Bangumi API v0",
-      "received": 299,
-      "errors": 1,
-      "lastSuccessAt": "2026-12-07T13:26:38.738Z",
-      "message": "anime: page 2: Network error while fetching https://api.bgm.tv/v0/subjects?type=2&sort=rank&limit=100&offset=100"
+      "received": 341,
+      "errors": 0,
+      "lastSuccessAt": "2026-12-08T14:24:53.605Z",
+      "message": null
     },
     "mal": {
       "status": "error",
       "via": "Jikan (MAL mirror)",
       "received": 0,
-      "errors": 357,
+      "errors": 354,
       "lastSuccessAt": "2026-10-03T09:08:33.849Z",
       "message": "anime: page 1: Network error while fetching https://api.jikan.moe/v4/top/anime?limit=25&page=1"
     },
     "anilist": {
       "status": "ok",
       "via": "catalog discovery + AniList GraphQL API",
-      "received": 357,
+      "received": 353,
       "errors": 0,
-      "lastSuccessAt": "2026-12-07T13:25:48.911Z",
+      "lastSuccessAt": "2026-12-08T14:24:14.421Z",
       "message": null
     }
   }
