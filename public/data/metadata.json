@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:32:44.025Z",
+  "generatedAt": "2026-12-12T18:10:32.988Z",
   "algorithmVersion": "1.1.0",
   "minimumSources": 1,
   "staleAfterDays": 14,
@@ -18,7 +18,7 @@
       "anime:mal": "error",
       "anime:bangumi": "ok",
       "anime:wikidata": "ok",
-      "anime:anilist-resolver": "error",
+      "anime:anilist-resolver": "partial",
       "anime:bangumi-resolver": "ok",
       "manga:anilist": "ok",
       "manga:mal": "error",
@@ -27,24 +27,24 @@
       "manga:anilist-resolver": "error",
       "manga:bangumi-resolver": "ok"
     },
-    "discoveryErrors": 6,
+    "discoveryErrors": 5,
     "mappingsAdded": {
-      "wikidata": 193,
-      "anilist": 0,
-      "bangumi": 108
+      "wikidata": 204,
+      "anilist": 3,
+      "bangumi": 98
     }
   },
   "commercial": {
     "sources": {
       "mangaCodexManga": {
         "status": "partial",
-        "received": 113,
+        "received": 115,
         "pages": 4,
         "message": "detail https://mangacodex.com/manga/excuse-me-dentist%20-its-touching-me?hist_tab=circulation: Unable to fetch https://mangacodex.com/manga/excuse-me-dentist%20-its-touching-me?hist_tab=circulation: 403 Forbidden"
       },
       "mangaCodexAnime": {
         "status": "ok",
-        "received": 87,
+        "received": 82,
         "pages": 62,
         "message": null
       },
@@ -55,7 +55,7 @@
       },
       "mangaWiki": {
         "status": "ok",
-        "received": 32,
+        "received": 34,
         "message": null
       },
       "animeWiki": {
@@ -76,41 +76,41 @@
     },
     "inheritedEditions": 0,
     "coverage": {
-      "anime": 96,
-      "manga": 122
+      "anime": 91,
+      "manga": 124
     }
   },
   "covers": {
     "available": 400,
-    "downloaded": 85,
-    "reused": 315,
+    "downloaded": 84,
+    "reused": 316,
     "failed": 0,
     "missing": 0,
-    "removed": 85
+    "removed": 84
   },
   "sources": {
     "bangumi": {
       "status": "ok",
       "via": "catalog discovery + Bangumi API v0",
-      "received": 339,
+      "received": 340,
       "errors": 0,
-      "lastSuccessAt": "2026-12-11T19:32:24.693Z",
+      "lastSuccessAt": "2026-12-12T18:10:19.376Z",
       "message": null
     },
     "mal": {
       "status": "error",
       "via": "Jikan (MAL mirror)",
       "received": 0,
-      "errors": 345,
+      "errors": 351,
       "lastSuccessAt": "2026-10-03T09:08:33.849Z",
       "message": "anime: page 1: Network error while fetching https://api.jikan.moe/v4/top/anime?limit=25&page=1"
     },
     "anilist": {
       "status": "ok",
       "via": "catalog discovery + AniList GraphQL API",
-      "received": 347,
+      "received": 351,
       "errors": 0,
-      "lastSuccessAt": "2026-12-11T19:31:45.022Z",
+      "lastSuccessAt": "2026-12-12T18:09:45.122Z",
       "message": null
     }
   }
