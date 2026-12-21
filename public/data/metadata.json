@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:23:14.428Z",
+  "generatedAt": "2026-12-21T10:34:58.563Z",
   "algorithmVersion": "1.1.0",
   "minimumSources": 1,
   "staleAfterDays": 14,
@@ -18,20 +18,20 @@
       "anime:mal": "error",
       "anime:bangumi": "ok",
       "anime:wikidata": "ok",
-      "anime:anilist-resolver": "partial",
+      "anime:anilist-resolver": "error",
       "anime:bangumi-resolver": "ok",
       "manga:anilist": "ok",
       "manga:mal": "error",
       "manga:bangumi": "ok",
-      "manga:wikidata": "ok",
+      "manga:wikidata": "error",
       "manga:anilist-resolver": "error",
       "manga:bangumi-resolver": "ok"
     },
-    "discoveryErrors": 5,
+    "discoveryErrors": 7,
     "mappingsAdded": {
-      "wikidata": 203,
-      "anilist": 3,
-      "bangumi": 99
+      "wikidata": 164,
+      "anilist": 0,
+      "bangumi": 124
     }
   },
   "commercial": {
@@ -44,7 +44,7 @@
       },
       "mangaCodexAnime": {
         "status": "ok",
-        "received": 82,
+        "received": 86,
         "pages": 62,
         "message": null
       },
@@ -55,7 +55,7 @@
       },
       "mangaWiki": {
         "status": "ok",
-        "received": 34,
+        "received": 30,
         "message": null
       },
       "animeWiki": {
@@ -76,41 +76,41 @@
     },
     "inheritedEditions": 0,
     "coverage": {
-      "anime": 91,
-      "manga": 124
+      "anime": 95,
+      "manga": 123
     }
   },
   "covers": {
     "available": 400,
-    "downloaded": 84,
-    "reused": 316,
+    "downloaded": 83,
+    "reused": 317,
     "failed": 0,
     "missing": 0,
-    "removed": 84
+    "removed": 83
   },
   "sources": {
     "bangumi": {
       "status": "ok",
       "via": "catalog discovery + Bangumi API v0",
-      "received": 340,
+      "received": 338,
       "errors": 0,
-      "lastSuccessAt": "2026-12-20T09:22:48.000Z",
+      "lastSuccessAt": "2026-12-21T10:34:33.627Z",
       "message": null
     },
     "mal": {
       "status": "error",
       "via": "Jikan (MAL mirror)",
       "received": 0,
-      "errors": 352,
+      "errors": 338,
       "lastSuccessAt": "2026-10-03T09:08:33.849Z",
       "message": "anime: page 1: Network error while fetching https://api.jikan.moe/v4/top/anime?limit=25&page=1"
     },
     "anilist": {
       "status": "ok",
       "via": "catalog discovery + AniList GraphQL API",
-      "received": 351,
+      "received": 338,
       "errors": 0,
-      "lastSuccessAt": "2026-12-20T09:22:05.706Z",
+      "lastSuccessAt": "2026-12-21T10:34:06.789Z",
       "message": null
     }
   }
