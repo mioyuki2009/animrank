@@ -448,55 +448,6 @@
     ]
   },
   {
-    "id": "anime:anilist-20954",
-    "medium": "anime",
-    "title": {
-      "zh": "A Silent Voice",
-      "original": "聲の形"
-    },
-    "year": 2016,
-    "format": "MOVIE",
-    "ids": {
-      "bangumi": 117777,
-      "mal": 28851,
-      "anilist": 20954
-    },
-    "aliases": [
-      "Koe no Katachi",
-      "A Silent Voice",
-      "聲の形",
-      "The Shape of Voice",
-      "A Voz do Silêncio",
-      "A Forma da Voz",
-      "La Forma della Voce",
-      "צורתו של קול",
-      "声之形",
-      "الحزن الصامت",
-      "Una voz silenciosa",
-      "La Forme de la voix",
-      "Форма голоса",
-      "Форма голосу",
-      "Tylus balsas",
-      "Balss forma",
-      "Дауыс пішіні",
-      "Sakit səs",
-      "รักไร้เสียง",
-      "Dáng hình thanh âm"
-    ],
-    "scores": {
-      "anilist": 8.8
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q23925035",
-      "articles": {
-        "ja": "映画 聲の形",
-        "en": "A Silent Voice (film)"
-      }
-    }
-  },
-  {
     "id": "anime:anilist-197474",
     "medium": "anime",
     "title": {
@@ -506,7 +457,7 @@
     "year": 2026,
     "format": "MOVIE",
     "ids": {
-      "bangumi": null,
+      "bangumi": 578766,
       "mal": 62277,
       "anilist": 197474
     },
@@ -853,112 +804,6 @@
       "articles": {
         "ja": "攻殻機動隊 S.A.C. 2nd GIG",
         "en": "Ghost in the Shell: S.A.C. 2nd GIG"
-      }
-    }
-  },
-  {
-    "id": "anime:bangumi-37460",
-    "medium": "anime",
-    "title": {
-      "zh": "哆啦A梦 大山版",
-      "original": "ドラえもん"
-    },
-    "year": 1979,
-    "format": "TV",
-    "ids": {
-      "bangumi": 37460,
-      "mal": 2471,
-      "anilist": 2471
-    },
-    "aliases": [
-      "哆啦A梦 大山版",
-      "ドラえもん",
-      "哆啦A梦 大山版",
-      "铜锣卫门",
-      "哆啦A梦 1979版",
-      "ドラえもん (1979年)",
-      "Doraemon"
-    ],
-    "scores": {
-      "bangumi": 8.7
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q664927",
-      "articles": {
-        "ja": "ドラえもん (1979年のテレビアニメ)",
-        "en": "Doraemon (1979 TV series)"
-      }
-    }
-  },
-  {
-    "id": "anime:bangumi-238",
-    "medium": "anime",
-    "title": {
-      "zh": "攻壳机动队2 无罪",
-      "original": "イノセンス"
-    },
-    "year": 2004,
-    "format": "剧场版",
-    "ids": {
-      "bangumi": 238,
-      "mal": 468,
-      "anilist": 468
-    },
-    "aliases": [
-      "攻壳机动队2 无罪",
-      "イノセンス",
-      "攻壳机动队2 无罪",
-      "攻殻機動隊イノセンス",
-      "Ghost in the Shell 2: Innocence",
-      "INNOCENCE",
-      "攻壳机动队2：无垢",
-      "攻壳机动队2之无邪"
-    ],
-    "scores": {
-      "bangumi": 8.7
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q1058469",
-      "articles": {
-        "ja": "イノセンス",
-        "en": "Ghost in the Shell 2: Innocence"
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-141953",
-    "medium": "anime",
-    "title": {
-      "zh": "False Memory (2026)",
-      "original": "记忆管理局 (2026)"
-    },
-    "year": 2026,
-    "format": "ONA",
-    "ids": {
-      "bangumi": 358568,
-      "mal": 60568,
-      "anilist": 141953
-    },
-    "aliases": [
-      "Jiyi Guanli Ju (2026)",
-      "False Memory (2026)",
-      "记忆管理局 (2026)",
-      "Управление воспоминаниями"
-    ],
-    "scores": {
-      "anilist": 8.7
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q141527911",
-      "articles": {
-        "ja": null,
-        "en": null
       }
     }
   },
@@ -1641,179 +1486,27 @@
     }
   },
   {
-    "id": "anime:anilist-142329",
+    "id": "anime:anilist-172463",
     "medium": "anime",
     "title": {
-      "zh": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
-      "original": "鬼滅の刃 遊郭編"
-    },
-    "year": 2021,
-    "format": "TV",
-    "ids": {
-      "bangumi": 328195,
-      "mal": 47778,
-      "anilist": 142329
-    },
-    "aliases": [
-      "Kimetsu no Yaiba: Yuukaku-hen",
-      "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
-      "鬼滅の刃 遊郭編",
-      "KnY 2",
-      "Demon Slayer: Kimetsu no Yaiba - Le quartier des plaisirs",
-      "ดาบพิฆาตอสูร ภาค 2 บทย่านเริงรมย์",
-      "Miecz zabójcy demonów – Kimetsu no Yaiba: Dzielnica uciech",
-      "귀멸의 칼날: 환락의 거리편",
-      "Клинок, Рассекающий Демонов: Квартал Красных Фонарей"
-    ],
-    "scores": {
-      "anilist": 8.6
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q105847067",
-      "articles": {
-        "ja": "鬼滅の刃 遊郭編",
-        "en": "Demon Slayer: Kimetsu no Yaiba season 2"
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-145064",
-    "medium": "anime",
-    "title": {
-      "zh": "JUJUTSU KAISEN Season 2",
-      "original": "呪術廻戦 第2期"
-    },
-    "year": 2023,
-    "format": "TV",
-    "ids": {
-      "bangumi": 369304,
-      "mal": 51009,
-      "anilist": 145064
-    },
-    "aliases": [
-      "Jujutsu Kaisen 2nd Season",
-      "JUJUTSU KAISEN Season 2",
-      "呪術廻戦 第2期",
-      "呪術廻戦 懐玉・玉折／渋谷事変 ",
-      "Jujutsu Kaisen: Kaigyoku Gyokusetsu / Shibuya Jihen",
-      "Jujutsu Kaisen: Hidden Inventory / Premature Death",
-      "JJK2",
-      "咒術迴戰  第二季",
-      "มหาเวทย์ผนึกมาร ภาค 2 ",
-      "咒术回战 2",
-      "2جوجوتسو كايسن ",
-      "Jujutsu Kaisen: Shibuya Incident"
-    ],
-    "scores": {
-      "anilist": 8.6
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q110897083",
-      "articles": {
-        "ja": null,
-        "en": "Jujutsu Kaisen season 2"
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-174788",
-    "medium": "anime",
-    "title": {
-      "zh": "LOOK BACK",
-      "original": "ルックバック"
-    },
-    "year": 2024,
-    "format": "MOVIE",
-    "ids": {
-      "bangumi": 480441,
-      "mal": 58125,
-      "anilist": 174788
-    },
-    "aliases": [
-      "Look Back",
-      "LOOK BACK",
-      "ルックバック"
-    ],
-    "scores": {
-      "anilist": 8.6
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q127526724",
-      "articles": {
-        "ja": null,
-        "en": "Look Back (2024 film)"
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-151514",
-    "medium": "anime",
-    "title": {
-      "zh": "Orb: On the Movements of the Earth",
-      "original": "チ。-地球の運動について-"
-    },
-    "year": 2024,
-    "format": "TV",
-    "ids": {
-      "bangumi": 389156,
-      "mal": 52215,
-      "anilist": 151514
-    },
-    "aliases": [
-      "Chi. Chikyuu no Undou ni Tsuite",
-      "Orb: On the Movements of the Earth",
-      "チ。-地球の運動について-",
-      "Chi: About the Movement of the Earth",
-      "สุริยะปราชญ์ ทฤษฎีสีเลือด",
-      "O ruchach Ziemi",
-      "Du mouvement de la Terre",
-      "Tierra, sangre, conocimiento: Sobre el movimiento de la Tierra",
-      "Ketzer - Tödliches Wissen über die Bewegung der Erde",
-      "על תנועת כדור הארץ",
-      "Il movimento della Terra",
-      "Про рух Землі",
-      "Orbe: Sobre os Movimentos da Terra"
-    ],
-    "scores": {
-      "anilist": 8.6
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q128199315",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-182587",
-    "medium": "anime",
-    "title": {
-      "zh": "OSHI NO KO Season 3",
-      "original": "【推しの子】第3期"
+      "zh": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+      "original": "呪術廻戦 死滅回游 前編"
     },
     "year": 2026,
     "format": "TV",
     "ids": {
-      "bangumi": 517057,
-      "mal": 60058,
-      "anilist": 182587
+      "bangumi": 472741,
+      "mal": 57658,
+      "anilist": 172463
     },
     "aliases": [
-      "[Oshi no Ko] 3rd Season",
-      "OSHI NO KO Season 3",
-      "【推しの子】第3期",
-      "[OSHI NO KO] Season 3",
-      "【OSHI NO KO】Season 3",
-      "[MOJA GWIAZDA] Sezon 3"
+      "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+      "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+      "呪術廻戦 死滅回游 前編",
+      "Jujutsu Kaisen 3rd Season",
+      "呪術廻戦 第3期",
+      "JJK3",
+      "มหาเวทย์ผนึกมาร จรดลล้างบาง พาร์ต 1"
     ],
     "scores": {
       "anilist": 8.6
@@ -1821,76 +1514,10 @@
     "series": null,
     "publication": null,
     "wikidata": {
-      "id": "Q130442335",
+      "id": "Q136030307",
       "articles": {
         "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-185407",
-    "medium": "anime",
-    "title": {
-      "zh": "Takopi's Original Sin",
-      "original": "タコピーの原罪"
-    },
-    "year": 2025,
-    "format": "ONA",
-    "ids": {
-      "bangumi": 527620,
-      "mal": 60489,
-      "anilist": 185407
-    },
-    "aliases": [
-      "Takopii no Genzai",
-      "Takopi's Original Sin",
-      "タコピーの原罪",
-      "Pierwszy grzech Takopiiego"
-    ],
-    "scores": {
-      "anilist": 8.6
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q131414367",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-166475",
-    "medium": "anime",
-    "title": {
-      "zh": "The Legend of Hei 2",
-      "original": "罗小黑战记 2"
-    },
-    "year": 2025,
-    "format": "MOVIE",
-    "ids": {
-      "bangumi": 442114,
-      "mal": 61952,
-      "anilist": 166475
-    },
-    "aliases": [
-      "Luo Xiaohei Zhan Ji 2",
-      "The Legend of Hei 2",
-      "罗小黑战记 2",
-      "The Legend of Hei 2"
-    ],
-    "scores": {
-      "anilist": 8.6
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q135420006",
-      "articles": {
-        "ja": null,
-        "en": "The Legend of Hei II"
+        "en": "Jujutsu Kaisen season 3"
       }
     }
   },
@@ -2626,109 +2253,6 @@
     }
   },
   {
-    "id": "anime:bangumi-18692",
-    "medium": "anime",
-    "title": {
-      "zh": "哆啦A梦",
-      "original": "ドラえもん"
-    },
-    "year": 2005,
-    "format": "TV",
-    "ids": {
-      "bangumi": 18692,
-      "mal": 8687,
-      "anilist": 8687
-    },
-    "aliases": [
-      "哆啦A梦",
-      "ドラえもん",
-      "哆啦A梦",
-      "哆啦A梦 水田版",
-      "哆啦A梦新番",
-      "哆啦A梦 2005版",
-      "ドラえもん (2005年)",
-      "ドラえもん 第2作第2期",
-      "Doraemon (2005)"
-    ],
-    "scores": {
-      "bangumi": 8.5
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q1136431",
-      "articles": {
-        "ja": "ドラえもん (2005年のテレビアニメ)",
-        "en": "Doraemon (2005 TV series)"
-      }
-    }
-  },
-  {
-    "id": "anime:bangumi-4583",
-    "medium": "anime",
-    "title": {
-      "zh": "机动战士高达 逆袭的夏亚",
-      "original": "機動戦士ガンダム 逆襲のシャア"
-    },
-    "year": 1988,
-    "format": "剧场版",
-    "ids": {
-      "bangumi": 4583,
-      "mal": 87,
-      "anilist": 87
-    },
-    "aliases": [
-      "机动战士高达 逆袭的夏亚",
-      "機動戦士ガンダム 逆襲のシャア",
-      "机动战士高达 逆袭的夏亚",
-      "Mobile Suit Gundam Char's Counterattack"
-    ],
-    "scores": {
-      "bangumi": 8.5
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q1363770",
-      "articles": {
-        "ja": "機動戦士ガンダム 逆襲のシャア",
-        "en": "Mobile Suit Gundam: Char's Counterattack"
-      }
-    }
-  },
-  {
-    "id": "anime:bangumi-9622",
-    "medium": "anime",
-    "title": {
-      "zh": "机动战士Z高达",
-      "original": "機動戦士Ζガンダム"
-    },
-    "year": 1985,
-    "format": "TV",
-    "ids": {
-      "bangumi": 9622,
-      "mal": 85,
-      "anilist": 85
-    },
-    "aliases": [
-      "机动战士Z高达",
-      "機動戦士Ζガンダム",
-      "机动战士Z高达"
-    ],
-    "scores": {
-      "bangumi": 8.5
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q698745",
-      "articles": {
-        "ja": "機動戦士Ζガンダム",
-        "en": "Mobile Suit Zeta Gundam"
-      }
-    }
-  },
-  {
     "id": "anime:bangumi-44693",
     "medium": "anime",
     "title": {
@@ -2810,6 +2334,43 @@
     }
   },
   {
+    "id": "anime:bangumi-298",
+    "medium": "anime",
+    "title": {
+      "zh": "天空之城",
+      "original": "天空の城ラピュタ"
+    },
+    "year": 1986,
+    "format": "剧场版",
+    "ids": {
+      "bangumi": 298,
+      "mal": 513,
+      "anilist": 513
+    },
+    "aliases": [
+      "天空之城",
+      "天空の城ラピュタ",
+      "天空之城",
+      "天空之城拉普他",
+      "空中城堡“拉普他”",
+      "Tenkû no shiro Rapyuta",
+      "Laputa: Castle in the Sky",
+      "空中城堡拉普他"
+    ],
+    "scores": {
+      "bangumi": 8.5
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q498577",
+      "articles": {
+        "ja": "天空の城ラピュタ",
+        "en": "Castle in the Sky"
+      }
+    }
+  },
+  {
     "id": "anime:bangumi-265",
     "medium": "anime",
     "title": {
@@ -2851,397 +2412,6 @@
       "articles": {
         "ja": "新世紀エヴァンゲリオン",
         "en": "Neon Genesis Evangelion"
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-101215",
-    "medium": "anime",
-    "title": {
-      "zh": "Chihayafuru 3",
-      "original": "ちはやふる 3"
-    },
-    "year": 2019,
-    "format": "TV",
-    "ids": {
-      "bangumi": 238815,
-      "mal": 37379,
-      "anilist": 101215
-    },
-    "aliases": [
-      "Chihayafuru 3",
-      "Chihayafuru 3",
-      "ちはやふる 3"
-    ],
-    "scores": {
-      "anilist": 8.5
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q127115931",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-140842",
-    "medium": "anime",
-    "title": {
-      "zh": "Chiikawa",
-      "original": "ちいかわ"
-    },
-    "year": 2022,
-    "format": "TV_SHORT",
-    "ids": {
-      "bangumi": 354700,
-      "mal": 50250,
-      "anilist": 140842
-    },
-    "aliases": [
-      "Chiikawa",
-      "Chiikawa",
-      "ちいかわ",
-      "Nanka Chiisakute Kawaii Yatsu",
-      "なんか小さくてかわいいやつ",
-      "吉伊卡哇"
-    ],
-    "scores": {
-      "anilist": 8.5
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q116699251",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-153518",
-    "medium": "anime",
-    "title": {
-      "zh": "Delicious in Dungeon",
-      "original": "ダンジョン飯"
-    },
-    "year": 2024,
-    "format": "TV",
-    "ids": {
-      "bangumi": 395378,
-      "mal": 52701,
-      "anilist": 153518
-    },
-    "aliases": [
-      "Dungeon Meshi",
-      "Delicious in Dungeon",
-      "ダンジョン飯",
-      "Dungeon Food",
-      "Dungeon Meal",
-      "Tragones y Mazmorras",
-      "Gloutons et Dragons",
-      "Подземелье вкусностей",
-      "던전밥",
-      "สูตรลับตำรับดันเจียน",
-      "Mỹ vị hầm ngục",
-      "Підземелля смакоти",
-      "迷宫饭",
-      "מבוכים ומטעמים",
-      "Dunmeshi",
-      "Labužníci v kobce",
-      "طعام الدهليز اللذيذ"
-    ],
-    "scores": {
-      "anilist": 8.5
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q126598644",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-140350",
-    "medium": "anime",
-    "title": {
-      "zh": "Kingdom Season 4",
-      "original": "キングダム 第4シリーズ"
-    },
-    "year": 2022,
-    "format": "TV",
-    "ids": {
-      "bangumi": 353266,
-      "mal": 50160,
-      "anilist": 140350
-    },
-    "aliases": [
-      "Kingdom 4th Season",
-      "Kingdom Season 4",
-      "キングダム 第4シリーズ",
-      "สงครามบัลลังก์ผงาดจิ๋นซี ภาค 4",
-      "Царство 4"
-    ],
-    "scores": {
-      "anilist": 8.5
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q111949415",
-      "articles": {
-        "ja": null,
-        "en": "Kingdom season 4"
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-155227",
-    "medium": "anime",
-    "title": {
-      "zh": "Kingdom Season 5",
-      "original": "キングダム 第5シリーズ"
-    },
-    "year": 2024,
-    "format": "TV",
-    "ids": {
-      "bangumi": 403503,
-      "mal": 53223,
-      "anilist": 155227
-    },
-    "aliases": [
-      "Kingdom 5th Season",
-      "Kingdom Season 5",
-      "キングダム 第5シリーズ",
-      "สงครามบัลลังก์ผงาดจิ๋นซี ภาค 5",
-      "Царство 5"
-    ],
-    "scores": {
-      "anilist": 8.5
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q123018535",
-      "articles": {
-        "ja": null,
-        "en": "Kingdom season 5"
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-190840",
-    "medium": "anime",
-    "title": {
-      "zh": "Kingdom Season 6",
-      "original": "キングダム 第6シリーズ"
-    },
-    "year": 2025,
-    "format": "TV",
-    "ids": {
-      "bangumi": 553106,
-      "mal": 61517,
-      "anilist": 190840
-    },
-    "aliases": [
-      "Kingdom 6th Season",
-      "Kingdom Season 6",
-      "キングダム 第6シリーズ",
-      "Царство 6"
-    ],
-    "scores": {
-      "anilist": 8.5
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q136442641",
-      "articles": {
-        "ja": null,
-        "en": "Kingdom season 6"
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-137667",
-    "medium": "anime",
-    "title": {
-      "zh": "Lord of Mysteries",
-      "original": "诡秘之主 小丑篇​"
-    },
-    "year": 2025,
-    "format": "ONA",
-    "ids": {
-      "bangumi": 345824,
-      "mal": 49818,
-      "anilist": 137667
-    },
-    "aliases": [
-      "Guimi Zhi Zhu: Xiaochou Pian",
-      "Lord of Mysteries",
-      "诡秘之主 小丑篇​",
-      "Lord of the Mysteries",
-      "LOTM",
-      "诡秘之主",
-      "Lord of Mysteries: The Clown",
-      "Chúa Tể Huyền Bí",
-      "Tuan Misteri",
-      "신비의 제왕",
-      "LoM"
-    ],
-    "scores": {
-      "anilist": 8.5
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q136028097",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-97983",
-    "medium": "anime",
-    "title": {
-      "zh": "Natsume's Book of Friends Season 6",
-      "original": "夏目友人帳 陸"
-    },
-    "year": 2017,
-    "format": "TV",
-    "ids": {
-      "bangumi": 203387,
-      "mal": 34591,
-      "anilist": 97983
-    },
-    "aliases": [
-      "Natsume Yuujinchou Roku",
-      "Natsume's Book of Friends Season 6",
-      "夏目友人帳 陸",
-      "Natsume Yuujinchou Season 6",
-      "Natsume's Book of Friends Six"
-    ],
-    "scores": {
-      "anilist": 8.5
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q120141838",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-21262",
-    "medium": "anime",
-    "title": {
-      "zh": "Owarimonogatari",
-      "original": "終物語"
-    },
-    "year": 2015,
-    "format": "TV",
-    "ids": {
-      "bangumi": 138829,
-      "mal": 31181,
-      "anilist": 21262
-    },
-    "aliases": [
-      "Owarimonogatari",
-      "Owarimonogatari",
-      "終物語",
-      "End Tale"
-    ],
-    "scores": {
-      "anilist": 8.5
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q124310040",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-156092",
-    "medium": "anime",
-    "title": {
-      "zh": "To Be Hero X",
-      "original": "凸变英雄X"
-    },
-    "year": 2025,
-    "format": "ONA",
-    "ids": {
-      "bangumi": 405212,
-      "mal": 53447,
-      "anilist": 156092
-    },
-    "aliases": [
-      "Tu Bian Yingxiong X",
-      "To Be Hero X",
-      "凸变英雄X",
-      "凸变英雄 第三季",
-      "To Be Hero 3",
-      "TBHX"
-    ],
-    "scores": {
-      "anilist": 8.5
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q133866311",
-      "articles": {
-        "ja": "TO BE HERO X",
-        "en": "To Be Hero X"
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-21827",
-    "medium": "anime",
-    "title": {
-      "zh": "Violet Evergarden",
-      "original": "ヴァイオレット・エヴァーガーデン"
-    },
-    "year": 2018,
-    "format": "TV",
-    "ids": {
-      "bangumi": 183878,
-      "mal": 33352,
-      "anilist": 21827
-    },
-    "aliases": [
-      "Violet Evergarden",
-      "Violet Evergarden",
-      "ヴァイオレット・エヴァーガーデン",
-      "ויולט אברגרדן",
-      "فيوليت",
-      "紫罗兰永恒花园"
-    ],
-    "scores": {
-      "anilist": 8.5
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q57390937",
-      "articles": {
-        "ja": "ヴァイオレット・エヴァーガーデン (アニメ)",
-        "en": null
       }
     }
   },
@@ -4099,6 +3269,45 @@
     }
   },
   {
+    "id": "anime:bangumi-3553",
+    "medium": "anime",
+    "title": {
+      "zh": "∀高达",
+      "original": "∀ガンダム"
+    },
+    "year": 1999,
+    "format": "TV",
+    "ids": {
+      "bangumi": 3553,
+      "mal": 95,
+      "anilist": 95
+    },
+    "aliases": [
+      "∀高达",
+      "∀ガンダム",
+      "∀高达",
+      "逆A高达",
+      "Turn A高达",
+      "倒A高达",
+      "ターンエーガンダム",
+      "Turn A Gundam",
+      "躺A",
+      "TA"
+    ],
+    "scores": {
+      "bangumi": 8.4
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q2352026",
+      "articles": {
+        "ja": "∀ガンダム",
+        "en": "Turn A Gundam"
+      }
+    }
+  },
+  {
     "id": "anime:anilist-190327",
     "medium": "anime",
     "title": {
@@ -4184,6 +3393,40 @@
       "articles": {
         "ja": null,
         "en": null
+      }
+    }
+  },
+  {
+    "id": "anime:bangumi-3302",
+    "medium": "anime",
+    "title": {
+      "zh": "福音战士新剧场版：破",
+      "original": "ヱヴァンゲリヲン新劇場版:破"
+    },
+    "year": 2009,
+    "format": "剧场版",
+    "ids": {
+      "bangumi": 3302,
+      "mal": 3784,
+      "anilist": 3784
+    },
+    "aliases": [
+      "福音战士新剧场版：破",
+      "ヱヴァンゲリヲン新劇場版:破",
+      "福音战士新剧场版：破",
+      "EVANGELION:2.0 YOU CAN (NOT) ADVANCE. (剧场上映)",
+      "EVANGELION:2.22 YOU CAN (NOT) ADVANCE (BD)"
+    ],
+    "scores": {
+      "bangumi": 8.4
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q614200",
+      "articles": {
+        "ja": "ヱヴァンゲリヲン新劇場版:破",
+        "en": "Evangelion: 2.0 You Can (Not) Advance"
       }
     }
   },
@@ -4476,610 +3719,6 @@
         "en": null
       }
     }
-  },
-  {
-    "id": "anime:anilist-100388",
-    "medium": "anime",
-    "title": {
-      "zh": "BANANA FISH",
-      "original": "BANANA FISH"
-    },
-    "year": 2018,
-    "format": "TV",
-    "ids": {
-      "bangumi": 228350,
-      "mal": 36649,
-      "anilist": 100388
-    },
-    "aliases": [
-      "BANANA FISH",
-      "BANANA FISH",
-      "BANANA FISH",
-      "バナナフィッシュ",
-      "香蕉鱼",
-      "Банановая рыба"
-    ],
-    "scores": {
-      "anilist": 8.4
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q106589421",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-175914",
-    "medium": "anime",
-    "title": {
-      "zh": "Call of the Night Season 2",
-      "original": "よふかしのうた Season 2"
-    },
-    "year": 2025,
-    "format": "TV",
-    "ids": {
-      "bangumi": 484623,
-      "mal": 58390,
-      "anilist": 175914
-    },
-    "aliases": [
-      "Yofukashi no Uta Season 2",
-      "Call of the Night Season 2",
-      "よふかしのうた Season 2",
-      "Zew nocy. Sezon 2"
-    ],
-    "scores": {
-      "anilist": 8.4
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q124814502",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-112151",
-    "medium": "anime",
-    "title": {
-      "zh": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
-      "original": "鬼滅の刃 無限列車編"
-    },
-    "year": 2020,
-    "format": "MOVIE",
-    "ids": {
-      "bangumi": 291494,
-      "mal": 40456,
-      "anilist": 112151
-    },
-    "aliases": [
-      "Kimetsu no Yaiba: Mugen Ressha-hen",
-      "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
-      "鬼滅の刃 無限列車編",
-      "KnY Movie",
-      "Els Guardians de la Nit: El Tren Infinit",
-      "Guardianes de la Noche: Tren Infinito",
-      "Demon Slayer: Mugen Treni",
-      "Demon Slayer: Il Treno Mugen",
-      "鬼灭之刃：无限列车篇",
-      "قاتل الشياطين الفيلم: قطار اللانهاية",
-      "ดาบพิฆาตอสูร เดอะมูฟวี่ : ศึกรถไฟสู่นิรันดร์",
-      "Demon Slayer: Kimetsu no Yaiba - Le film : Le train de l'Infini",
-      "ΚΥΝΗΓΟΣ ΔΑΙΜΟΝΩΝ: KIMETSU NO YAIBA – Η ΤΑΙΝΙΑ: ΤΟ ΤΡΕΝΟ ΜΟΥΓΚΕΝ",
-      "극장판 귀멸의 칼날: 무한열차편",
-      "Клинок, Рассекающий Демонов: Бесконечный Поезд"
-    ],
-    "scores": {
-      "anilist": 8.4
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q96376192",
-      "articles": {
-        "ja": "劇場版「鬼滅の刃」無限列車編",
-        "en": "Demon Slayer: Kimetsu no Yaiba – The Movie: Mugen Train"
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-182309",
-    "medium": "anime",
-    "title": {
-      "zh": "Grand Blue Dreaming Season 2",
-      "original": "ぐらんぶる Season 2"
-    },
-    "year": 2025,
-    "format": "TV",
-    "ids": {
-      "bangumi": 515880,
-      "mal": 59986,
-      "anilist": 182309
-    },
-    "aliases": [
-      "Grand Blue Season 2",
-      "Grand Blue Dreaming Season 2",
-      "ぐらんぶる Season 2",
-      "Grand Blue ก๊วนป่วนชวนบุ๋งบุ๋ง ซีซัน 2"
-    ],
-    "scores": {
-      "anilist": 8.4
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q130382140",
-      "articles": {
-        "ja": null,
-        "en": "Grand Blue Dreaming season 2"
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-99750",
-    "medium": "anime",
-    "title": {
-      "zh": "I Want to Eat Your Pancreas",
-      "original": "君の膵臓をたべたい"
-    },
-    "year": 2018,
-    "format": "MOVIE",
-    "ids": {
-      "bangumi": 221736,
-      "mal": 36098,
-      "anilist": 99750
-    },
-    "aliases": [
-      "Kimi no Suizou wo Tabetai",
-      "I Want to Eat Your Pancreas",
-      "君の膵臓をたべたい",
-      "Quiero Comerme tu Páncreas",
-      "Voglio mangiare il tuo pancreas",
-      "Je veux manger ton pancréas",
-      "Vull menjar-me el teu pàncrees",
-      "Kimisui",
-      "Eu Quero Comer Seu Pâncreas",
-      "Хочу съесть твою поджелудочную железу",
-      "ตับอ่อนเธอนั้นขอฉันเถอะนะ",
-      "Tớ Muốn Ăn Tụy Của Cậu"
-    ],
-    "scores": {
-      "anilist": 8.4
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q56421709",
-      "articles": {
-        "ja": null,
-        "en": "I Want to Eat Your Pancreas (film)"
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-113415",
-    "medium": "anime",
-    "title": {
-      "zh": "JUJUTSU KAISEN",
-      "original": "呪術廻戦"
-    },
-    "year": 2020,
-    "format": "TV",
-    "ids": {
-      "bangumi": 294993,
-      "mal": 40748,
-      "anilist": 113415
-    },
-    "aliases": [
-      "Jujutsu Kaisen",
-      "JUJUTSU KAISEN",
-      "呪術廻戦",
-      "JJK",
-      "Sorcery Fight",
-      "咒术回战",
-      "주술회전",
-      "มหาเวทย์ผนึกมาร",
-      "جوجوتسو كايسن",
-      "Магическая битва",
-      "咒術迴戰",
-      "Chú Thuật Hồi Chiến"
-    ],
-    "scores": {
-      "anilist": 8.4
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q110897082",
-      "articles": {
-        "ja": null,
-        "en": "Jujutsu Kaisen season 1"
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-202269",
-    "medium": "anime",
-    "title": {
-      "zh": "Love Unseen Beneath the Clear Night Sky",
-      "original": "透明な夜に駆ける君と、目に見えない恋をした。"
-    },
-    "year": 2026,
-    "format": "TV",
-    "ids": {
-      "bangumi": 607340,
-      "mal": 62936,
-      "anilist": 202269
-    },
-    "aliases": [
-      "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita.",
-      "Love Unseen Beneath the Clear Night Sky",
-      "透明な夜に駆ける君と、目に見えない恋をした。",
-      "かけ恋",
-      "Kakekoi",
-      "Un amour invisible",
-      "รักที่มองไม่เห็น ด้วยตา กับเธอในค่ำคืนที่แสนจะเลือนราง"
-    ],
-    "scores": {
-      "anilist": 8.4
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q136780002",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-21710",
-    "medium": "anime",
-    "title": {
-      "zh": "Natsume's Book of Friends Season 5",
-      "original": "夏目友人帳 伍"
-    },
-    "year": 2016,
-    "format": "TV",
-    "ids": {
-      "bangumi": 174638,
-      "mal": 32983,
-      "anilist": 21710
-    },
-    "aliases": [
-      "Natsume Yuujinchou Go",
-      "Natsume's Book of Friends Season 5",
-      "夏目友人帳 伍",
-      "Natsume's Book of Friends Five"
-    ],
-    "scores": {
-      "anilist": 8.4
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q120141837",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-166611",
-    "medium": "anime",
-    "title": {
-      "zh": "Natsume's Book of Friends Season 7",
-      "original": "夏目友人帳 漆"
-    },
-    "year": 2024,
-    "format": "TV",
-    "ids": {
-      "bangumi": 443676,
-      "mal": 55823,
-      "anilist": 166611
-    },
-    "aliases": [
-      "Natsume Yuujinchou Shichi",
-      "Natsume's Book of Friends Season 7",
-      "夏目友人帳 漆",
-      "Natsume Yuujinchou Season 7",
-      "Natsume's Book of Friends Seven"
-    ],
-    "scores": {
-      "anilist": 8.4
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q120141839",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-206914",
-    "medium": "anime",
-    "title": {
-      "zh": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
-      "original": "日本三國"
-    },
-    "year": 2026,
-    "format": "ONA",
-    "ids": {
-      "bangumi": 623851,
-      "mal": 63375,
-      "anilist": 206914
-    },
-    "aliases": [
-      "Nippon Sangoku",
-      "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
-      "日本三國",
-      "Nippon Sangoku: Trzy Narody Wschodzącego Słońca",
-      "Les Nations du Soleil Sanglant",
-      "NIPPON SANGOKU: สามก๊กญี่ปุ่น",
-      "Nippon Sangoku: A Guerra das Três Nações",
-      "NIPPON SANGOKU: Kızıl Güneşin Üç Ulusu",
-      "Nippon Sangoku: Las tres naciones del sol carmesí"
-    ],
-    "scores": {
-      "anilist": 8.4
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q137909552",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-166531",
-    "medium": "anime",
-    "title": {
-      "zh": "OSHI NO KO Season 2",
-      "original": "【推しの子】第2期"
-    },
-    "year": 2024,
-    "format": "TV",
-    "ids": {
-      "bangumi": 443428,
-      "mal": 55791,
-      "anilist": 166531
-    },
-    "aliases": [
-      "[Oshi no Ko] 2nd Season",
-      "OSHI NO KO Season 2",
-      "【推しの子】第2期",
-      "我推的孩子",
-      "[OSHI NO KO] Season 2",
-      "【OSHI NO KO】Season 2",
-      "[MOJA GWIAZDA] Sezon 2",
-      "[Oshi no Ko]",
-      "OSHI NO KO",
-      "【推しの子】",
-      "Favorite Girl",
-      "My Idol's Child",
-      "[Mein*Star]",
-      "เกิดใหม่เป็นลูกโอชิ",
-      "Anak Idola",
-      "【OSHI NO KO】",
-      "【推しの子】Mother and Children",
-      "[Oshi no Ko] Mother and Children",
-      "【최애의 아이】",
-      "Đứa Con Của Thần Tượng",
-      "[OSHI NO KO]",
-      "[MOJA GWIAZDA]"
-    ],
-    "scores": {
-      "anilist": 8.4
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q120122299",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-104157",
-    "medium": "anime",
-    "title": {
-      "zh": "Rascal Does Not Dream of a Dreaming Girl",
-      "original": "青春ブタ野郎はゆめみる少女の夢を見ない"
-    },
-    "year": 2019,
-    "format": "MOVIE",
-    "ids": {
-      "bangumi": 260680,
-      "mal": 38329,
-      "anilist": 104157
-    },
-    "aliases": [
-      "Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai",
-      "Rascal Does Not Dream of a Dreaming Girl",
-      "青春ブタ野郎はゆめみる少女の夢を見ない",
-      "青ブタ",
-      "Ao Buta ",
-      "青春猪头少年不会梦到怀梦美少女",
-      "Этот глупый свин не понимает мечту девочки-зайки. Фильм",
-      "Негодник, которому не снилась девушка-кролик. Фильм"
-    ],
-    "scores": {
-      "anilist": 8.4
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q66788914",
-      "articles": {
-        "ja": null,
-        "en": "Rascal Does Not Dream of a Dreaming Girl"
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-176496",
-    "medium": "anime",
-    "title": {
-      "zh": "Solo Leveling Season 2 -Arise from the Shadow-",
-      "original": "俺だけレベルアップな件 Season 2 -Arise from the Shadow-"
-    },
-    "year": 2025,
-    "format": "TV",
-    "ids": {
-      "bangumi": 487630,
-      "mal": 58567,
-      "anilist": 176496
-    },
-    "aliases": [
-      "Ore dake Level Up na Ken: Season 2 - Arise from the Shadow",
-      "Solo Leveling Season 2 -Arise from the Shadow-",
-      "俺だけレベルアップな件 Season 2 -Arise from the Shadow-",
-      "Na Honjaman Level Up 2",
-      "나 혼자만 레벨업 2",
-      "俺だけレベルアップな件 第2期",
-      "Ore dake Level Up na Ken 2nd Season",
-      "Solo Leveling 2ª Temporada -Ergam-se das Sombras-",
-      "나 혼자만 레벨업 -ARISE FROM THE SHADOW-"
-    ],
-    "scores": {
-      "anilist": 8.4
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q125221707",
-      "articles": {
-        "ja": null,
-        "en": "Solo Leveling season 2"
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-181444",
-    "medium": "anime",
-    "title": {
-      "zh": "The Fragrant Flower Blooms With Dignity",
-      "original": "薫る花は凛と咲く"
-    },
-    "year": 2025,
-    "format": "TV",
-    "ids": {
-      "bangumi": 513345,
-      "mal": 59845,
-      "anilist": 181444
-    },
-    "aliases": [
-      "Kaoru Hana wa Rin to Saku",
-      "The Fragrant Flower Blooms With Dignity",
-      "薫る花は凛と咲く",
-      "Kaoru i Rin: Rozkwitając z tobą",
-      "BLOOM",
-      "Благоухающий цветок расцветает с достоинством",
-      "La nobleza de las flores",
-      "Kaoru und Rin",
-      "Güzel Kokulu Çiçekler Zarafetle Açar"
-    ],
-    "scores": {
-      "anilist": 8.4
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q130305455",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-103047",
-    "medium": "anime",
-    "title": {
-      "zh": "Violet Evergarden: the Movie",
-      "original": "劇場版 ヴァイオレット・エヴァーガーデン"
-    },
-    "year": 2020,
-    "format": "MOVIE",
-    "ids": {
-      "bangumi": 242216,
-      "mal": 37987,
-      "anilist": 103047
-    },
-    "aliases": [
-      "Violet Evergarden Movie",
-      "Violet Evergarden: the Movie",
-      "劇場版 ヴァイオレット・エヴァーガーデン",
-      "Виолетта Эвергарден",
-      "Вайоллет Эвергарден",
-      "薇尔莉特·伊芙加登",
-      "Violet Evergarden : Le film",
-      "Violet Evergarden Gaiden: Eien to Jidou Shuki Ningyou",
-      "Violet Evergarden: Eternity and the Auto Memory Doll",
-      "ヴァイオレット・エヴァーガーデン 外伝~永遠と自動手記人形~",
-      "Violet Evergarden und das Band der Freundschaft",
-      "Violet Evergarden Gaiden: La Eternidad y la Muñeca de Recuerdos Automáticos",
-      "Violet Evergarden Gaiden: Eternidade e a Boneca de Automemória",
-      "فيوليت: الأبدية وذكريات الدمية الآلية",
-      "Вайолет Эвергарден: Вечность и призрак пера",
-      "Violet Evergarden: Věčnost a Píšící panenka",
-      "Violet Evergarden : Éternité et la Poupée de Souvenirs Automatiques"
-    ],
-    "scores": {
-      "anilist": 8.4
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q106434135",
-      "articles": {
-        "ja": null,
-        "en": "Violet Evergarden: The Movie"
-      }
-    }
-  },
-  {
-    "id": "anime:anilist-213658",
-    "medium": "anime",
-    "title": {
-      "zh": "Ace of the Diamond act II -Second Season-",
-      "original": "ダイヤのA actⅡ -Second Season- 第2クール"
-    },
-    "year": 2026,
-    "format": "TV",
-    "ids": {
-      "bangumi": null,
-      "mal": 64505,
-      "anilist": 213658
-    },
-    "aliases": [
-      "Diamond no Ace act II: Second Season Part 2",
-      "Ace of the Diamond act II -Second Season-",
-      "ダイヤのA actⅡ -Second Season- 第2クール"
-    ],
-    "scores": {
-      "anilist": 8.4
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": null
   },
   {
     "id": "anime:anilist-21718",
@@ -5852,10 +4491,10 @@
     "series": null,
     "publication": null,
     "wikidata": {
-      "id": "Q123468078",
+      "id": "Q100332172",
       "articles": {
         "ja": null,
-        "en": null
+        "en": "Attack on Titan season 4"
       }
     }
   },
@@ -5951,7 +4590,8 @@
       "ブラッククローバー 第2期",
       "黑色五叶草 第二季",
       "ブラッククローバー 2nd Season",
-      "黑色四叶草 第二季"
+      "黑色四叶草 第二季",
+      "ブラクロ"
     ],
     "scores": {
       "anilist": 8.8,
@@ -6594,44 +5234,6 @@
     }
   },
   {
-    "id": "anime:bangumi-4163",
-    "medium": "anime",
-    "title": {
-      "zh": "百变之星",
-      "original": "カレイドスター"
-    },
-    "year": 2003,
-    "format": "TV",
-    "ids": {
-      "bangumi": 4163,
-      "mal": 427,
-      "anilist": 427
-    },
-    "aliases": [
-      "百变之星",
-      "カレイドスター",
-      "百变之星",
-      "百变之星 崭新之翼",
-      "カレイドスター 新たなる翼",
-      "万花筒之星",
-      "星梦美少女",
-      "卡莱多之星",
-      "Kaleido Star"
-    ],
-    "scores": {
-      "bangumi": 8.3
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q539284",
-      "articles": {
-        "ja": "カレイドスター",
-        "en": "Kaleido Star"
-      }
-    }
-  },
-  {
     "id": "anime:anilist-99426",
     "medium": "anime",
     "title": {
@@ -6711,6 +5313,73 @@
       "articles": {
         "ja": null,
         "en": null
+      }
+    }
+  },
+  {
+    "id": "anime:bangumi-842",
+    "medium": "anime",
+    "title": {
+      "zh": "东京教父",
+      "original": "東京ゴッドファーザーズ"
+    },
+    "year": 2003,
+    "format": "剧场版",
+    "ids": {
+      "bangumi": 842,
+      "mal": 759,
+      "anilist": 759
+    },
+    "aliases": [
+      "东京教父",
+      "東京ゴッドファーザーズ",
+      "东京教父"
+    ],
+    "scores": {
+      "bangumi": 8.3
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q917278",
+      "articles": {
+        "ja": "東京ゴッドファーザーズ",
+        "en": "Tokyo Godfathers"
+      }
+    }
+  },
+  {
+    "id": "anime:bangumi-295",
+    "medium": "anime",
+    "title": {
+      "zh": "风之谷",
+      "original": "風の谷のナウシカ"
+    },
+    "year": 1984,
+    "format": "剧场版",
+    "ids": {
+      "bangumi": 295,
+      "mal": 572,
+      "anilist": 572
+    },
+    "aliases": [
+      "风之谷",
+      "風の谷のナウシカ",
+      "风之谷",
+      "风之谷的娜乌西卡",
+      "Nausicaa Of The Valley Of The Wind",
+      "风谷少女"
+    ],
+    "scores": {
+      "bangumi": 8.3
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q8885676",
+      "articles": {
+        "ja": "風の谷のナウシカ (映画)",
+        "en": "Nausicaä of the Valley of the Wind (film)"
       }
     }
   },
@@ -6797,40 +5466,6 @@
     }
   },
   {
-    "id": "anime:bangumi-8986",
-    "medium": "anime",
-    "title": {
-      "zh": "蜡笔小新：大人王国的反击",
-      "original": "クレヨンしんちゃん 嵐を呼ぶ モーレツ!オトナ帝国の逆襲"
-    },
-    "year": 2001,
-    "format": "剧场版",
-    "ids": {
-      "bangumi": 8986,
-      "mal": 2450,
-      "anilist": 2450
-    },
-    "aliases": [
-      "蜡笔小新：大人王国的反击",
-      "クレヨンしんちゃん 嵐を呼ぶ モーレツ!オトナ帝国の逆襲",
-      "蜡笔小新：大人王国的反击",
-      "蜡笔小新：暴风大人帝国反击战",
-      "蜡笔小新：风起云涌 猛烈！大人帝国的反击"
-    ],
-    "scores": {
-      "bangumi": 8.3
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q1186464",
-      "articles": {
-        "ja": "クレヨンしんちゃん 嵐を呼ぶ モーレツ!オトナ帝国の逆襲",
-        "en": "Crayon Shin-chan: The Storm Called: The Adult Empire Strikes Back"
-      }
-    }
-  },
-  {
     "id": "anime:anilist-21127",
     "medium": "anime",
     "title": {
@@ -6868,27 +5503,29 @@
     }
   },
   {
-    "id": "anime:bangumi-605",
+    "id": "anime:bangumi-3774",
     "medium": "anime",
     "title": {
-      "zh": "棋魂",
-      "original": "ヒカルの碁"
+      "zh": "轻音少女",
+      "original": "けいおん！！"
     },
-    "year": 2001,
+    "year": 2010,
     "format": "TV",
     "ids": {
-      "bangumi": 605,
-      "mal": 135,
-      "anilist": 135
+      "bangumi": 3774,
+      "mal": 7791,
+      "anilist": 7791
     },
     "aliases": [
-      "棋魂",
-      "ヒカルの碁",
-      "棋魂",
-      "棋灵王",
-      "光的围棋",
-      "光之棋",
-      "Hikaru no Go"
+      "轻音少女 第二季",
+      "けいおん！！",
+      "轻音！！",
+      "轻音 第2季",
+      "K-ON!!",
+      "轻音少女",
+      "けいおん！",
+      "轻音！",
+      "K-ON!"
     ],
     "scores": {
       "bangumi": 8.3
@@ -6896,79 +5533,43 @@
     "series": null,
     "publication": null,
     "wikidata": {
-      "id": "Q100606348",
+      "id": "Q15863577",
       "articles": {
-        "ja": "ヒカルの碁 (アニメ)",
+        "ja": null,
+        "en": "K-On!!"
+      }
+    }
+  },
+  {
+    "id": "anime:bangumi-1269",
+    "medium": "anime",
+    "title": {
+      "zh": "水星领航员 第二季",
+      "original": "ARIA The NATURAL"
+    },
+    "year": 2006,
+    "format": "TV",
+    "ids": {
+      "bangumi": 1269,
+      "mal": 962,
+      "anilist": 962
+    },
+    "aliases": [
+      "水星领航员 第二季",
+      "ARIA The NATURAL",
+      "水星领航员 第二季",
+      "アリア The NATURAL"
+    ],
+    "scores": {
+      "bangumi": 8.3
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q90570315",
+      "articles": {
+        "ja": null,
         "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:bangumi-3128",
-    "medium": "anime",
-    "title": {
-      "zh": "数码宝贝大冒险",
-      "original": "デジモンアドベンチャー"
-    },
-    "year": 1999,
-    "format": "TV",
-    "ids": {
-      "bangumi": 3128,
-      "mal": 552,
-      "anilist": 552
-    },
-    "aliases": [
-      "数码宝贝大冒险",
-      "デジモンアドベンチャー",
-      "数码宝贝大冒险",
-      "数码暴龙",
-      "数码宝贝",
-      "数码兽大冒险",
-      "数码暴龙大冒险",
-      "Digimon Adventure"
-    ],
-    "scores": {
-      "bangumi": 8.3
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q689114",
-      "articles": {
-        "ja": "デジモンアドベンチャー",
-        "en": "Digimon Adventure (1999 TV series)"
-      }
-    }
-  },
-  {
-    "id": "anime:bangumi-37183",
-    "medium": "anime",
-    "title": {
-      "zh": "太阳之牙达格拉姆",
-      "original": "太陽の牙ダグラム"
-    },
-    "year": 1981,
-    "format": "TV",
-    "ids": {
-      "bangumi": 37183,
-      "mal": 2257,
-      "anilist": 2257
-    },
-    "aliases": [
-      "太阳之牙达格拉姆",
-      "太陽の牙ダグラム",
-      "太阳之牙达格拉姆"
-    ],
-    "scores": {
-      "bangumi": 8.3
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q1074389",
-      "articles": {
-        "ja": "太陽の牙ダグラム",
-        "en": "Fang of the Sun Dougram"
       }
     }
   },
@@ -7004,41 +5605,6 @@
       "id": "Q116177963",
       "articles": {
         "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "anime:bangumi-276",
-    "medium": "anime",
-    "title": {
-      "zh": "幸运星",
-      "original": "らき☆すた"
-    },
-    "year": 2007,
-    "format": "TV",
-    "ids": {
-      "bangumi": 276,
-      "mal": 1887,
-      "anilist": 1887
-    },
-    "aliases": [
-      "幸运星",
-      "らき☆すた",
-      "幸运星",
-      "脑残星",
-      "Raki☆Suta",
-      "Lucky Star"
-    ],
-    "scores": {
-      "bangumi": 8.3
-    },
-    "series": null,
-    "publication": null,
-    "wikidata": {
-      "id": "Q5973302",
-      "articles": {
-        "ja": "らき☆すた (アニメ)",
         "en": null
       }
     }
@@ -7173,7 +5739,6 @@
       "anilist": 127230
     },
     "aliases": [
-      "Chainsaw Man",
       "Chainsaw Man",
       "チェンソーマン",
       "CSM",
@@ -7406,6 +5971,434 @@
         "en": "Land of the Lustrous (TV series)"
       }
     }
+  },
+  {
+    "id": "anime:anilist-189275",
+    "medium": "anime",
+    "title": {
+      "zh": "Medalist Season 2",
+      "original": "メダリスト 第2期"
+    },
+    "year": 2026,
+    "format": "TV",
+    "ids": {
+      "bangumi": 548818,
+      "mal": 61335,
+      "anilist": 189275
+    },
+    "aliases": [
+      "Medalist 2nd Season",
+      "Medalist Season 2",
+      "メダリスト 第2期"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q133697984",
+      "articles": {
+        "ja": null,
+        "en": null
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-186861",
+    "medium": "anime",
+    "title": {
+      "zh": "Ne Zha 2",
+      "original": "哪吒之魔童闹海"
+    },
+    "year": 2025,
+    "format": "MOVIE",
+    "ids": {
+      "bangumi": 383308,
+      "mal": 60544,
+      "anilist": 186861
+    },
+    "aliases": [
+      "Nezha: Zhi Mo Tong Nao Hai",
+      "Ne Zha 2",
+      "哪吒之魔童闹海",
+      "Ne Zha: The Devil Boy in the Sea",
+      "Ne Zha 2: W krainie potworów",
+      "Ne Zha 2: O Renascer da Alma",
+      "Nézhā zhī Mótóng nào hǎi"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q131937861",
+      "articles": {
+        "ja": "ナタ 魔童の大暴れ",
+        "en": "Ne Zha 2"
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-113717",
+    "medium": "anime",
+    "title": {
+      "zh": "Ranking of Kings",
+      "original": "王様ランキング"
+    },
+    "year": 2021,
+    "format": "TV",
+    "ids": {
+      "bangumi": 296109,
+      "mal": 40834,
+      "anilist": 113717
+    },
+    "aliases": [
+      "Ousama Ranking",
+      "Ranking of Kings",
+      "王様ランキング",
+      "King Ranking",
+      "อันดับพระราชา",
+      "تصنيف الملوك",
+      "國王排名"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q101230845",
+      "articles": {
+        "ja": null,
+        "en": "Ranking of Kings (TV series)"
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-161474",
+    "medium": "anime",
+    "title": {
+      "zh": "Rascal Does Not Dream of a Knapsack Kid",
+      "original": "青春ブタ野郎はランドセルガールの夢を見ない"
+    },
+    "year": 2023,
+    "format": "MOVIE",
+    "ids": {
+      "bangumi": 426239,
+      "mal": 54870,
+      "anilist": 161474
+    },
+    "aliases": [
+      "Seishun Buta Yarou wa Randoseru Girl no Yume wo Minai",
+      "Rascal Does Not Dream of a Knapsack Kid",
+      "青春ブタ野郎はランドセルガールの夢を見ない",
+      "Rascal Does Not Dream of a Knapsack Kid",
+      "Ao Buta",
+      "青ブタ"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q119787093",
+      "articles": {
+        "ja": null,
+        "en": "Rascal Does Not Dream of a Knapsack Kid"
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-129201",
+    "medium": "anime",
+    "title": {
+      "zh": "Summer Time Rendering",
+      "original": "サマータイムレンダ"
+    },
+    "year": 2022,
+    "format": "TV",
+    "ids": {
+      "bangumi": 326895,
+      "mal": 47194,
+      "anilist": 129201
+    },
+    "aliases": [
+      "Summer Time Render",
+      "Summer Time Rendering",
+      "サマータイムレンダ",
+      "Summertime Render",
+      "ปริศนาบ้านเก่า เงามรณะ",
+      "A Ilha das Sombras",
+      "夏日重现",
+      "La Isla de las Sombras",
+      "Tajemnica wyspy ",
+      "לעבור את הקיץ",
+      "Bright Sun – Dark Shadows"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q107612221",
+      "articles": {
+        "ja": null,
+        "en": null
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-138425",
+    "medium": "anime",
+    "title": {
+      "zh": "Teasing Master Takagi-san: The Movie",
+      "original": "劇場版 からかい上手の高木さん"
+    },
+    "year": 2022,
+    "format": "MOVIE",
+    "ids": {
+      "bangumi": 347888,
+      "mal": 49722,
+      "anilist": 138425
+    },
+    "aliases": [
+      "Karakai Jouzu no Takagi-san Movie",
+      "Teasing Master Takagi-san: The Movie",
+      "劇場版 からかい上手の高木さん",
+      "แกล้งนัก รักนะ รู้ยัง? มูฟวี่",
+      "Quand Takagi me Taquine, le Film",
+      "La Maestra de las Bromas Takagi-san: La Película"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q111512826",
+      "articles": {
+        "ja": null,
+        "en": "Teasing Master Takagi-san: The Movie"
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-182205",
+    "medium": "anime",
+    "title": {
+      "zh": "That Time I Got Reincarnated as a Slime Season 4",
+      "original": "転生したらスライムだった件 第4期 第1・2クール"
+    },
+    "year": 2026,
+    "format": "TV",
+    "ids": {
+      "bangumi": 515594,
+      "mal": 59970,
+      "anilist": 182205
+    },
+    "aliases": [
+      "Tensei Shitara Slime Datta Ken 4th Season Part 1 & 2",
+      "That Time I Got Reincarnated as a Slime Season 4",
+      "転生したらスライムだった件 第4期 第1・2クール",
+      "Tensura 4",
+      "転スラ 4",
+      "เกิดใหม่ทั้งทีก็เป็นสไลม์ไปซะแล้ว ซีซั่น 4",
+      "О моём перерождении в слизь 4",
+      "Aquella vez que me convertí en slime - Temporada 4",
+      "Moi, quand je me réincarne en Slime Saison 4",
+      "転スラ 第4期 第1・2クール",
+      "Tensura 4th Season Part 1 & Part 2"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q130375459",
+      "articles": {
+        "ja": null,
+        "en": "That Time I Got Reincarnated as a Slime season 4"
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-21804",
+    "medium": "anime",
+    "title": {
+      "zh": "The Disastrous Life of Saiki K.",
+      "original": "斉木楠雄のΨ難"
+    },
+    "year": 2016,
+    "format": "TV_SHORT",
+    "ids": {
+      "bangumi": 181354,
+      "mal": 33255,
+      "anilist": 21804
+    },
+    "aliases": [
+      "Saiki Kusuo no Ψ-nan",
+      "The Disastrous Life of Saiki K.",
+      "斉木楠雄のΨ難",
+      "חייו הרי-האסון של סאיקי ק",
+      "Η Καταστροφική Ζωή του Σάικι Κ",
+      "Ох уж этот экстрасенс Сайки Кусуо!"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q55229501",
+      "articles": {
+        "ja": null,
+        "en": null
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-101759",
+    "medium": "anime",
+    "title": {
+      "zh": "The Promised Neverland",
+      "original": "約束のネバーランド"
+    },
+    "year": 2019,
+    "format": "TV",
+    "ids": {
+      "bangumi": 243916,
+      "mal": 37779,
+      "anilist": 101759
+    },
+    "aliases": [
+      "Yakusoku no Neverland",
+      "The Promised Neverland",
+      "約束のネバーランド",
+      "YakuNeba",
+      "TPN",
+      "نيفرلاند الموعودة",
+      "约定的梦幻岛",
+      "พันธสัญญาเนเวอร์แลนด์",
+      "約定的夢幻島"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q97354628",
+      "articles": {
+        "ja": null,
+        "en": "The Promised Neverland season 1"
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-186497",
+    "medium": "anime",
+    "title": {
+      "zh": "The Ramparts of Ice",
+      "original": "氷の城壁"
+    },
+    "year": 2026,
+    "format": "TV",
+    "ids": {
+      "bangumi": 535669,
+      "mal": 60852,
+      "anilist": 186497
+    },
+    "aliases": [
+      "Koori no Jouheki",
+      "The Ramparts of Ice",
+      "氷の城壁",
+      "Parede de Gelo",
+      "Стены изо льда",
+      "ปราการน้ำแข็งแห่งหัวใจ"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q140407323",
+      "articles": {
+        "ja": null,
+        "en": null
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-392",
+    "medium": "anime",
+    "title": {
+      "zh": "Yu Yu Hakusho: Ghostfiles",
+      "original": "幽☆遊☆白書"
+    },
+    "year": 1992,
+    "format": "TV",
+    "ids": {
+      "bangumi": 8803,
+      "mal": 392,
+      "anilist": 392
+    },
+    "aliases": [
+      "Yuu☆Yuu☆Hakusho",
+      "Yu Yu Hakusho: Ghostfiles",
+      "幽☆遊☆白書",
+      "Yu Yu Hakusho",
+      "Ghost Fighter",
+      "Poltergeist Report",
+      "YYH",
+      "יו יו האקושו",
+      "يو يو هاكوشو: ملفات الأشباح",
+      "Yu degli spettri",
+      "Отчет о буйстве духов"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q286950",
+      "articles": {
+        "ja": "幽☆遊☆白書 (テレビアニメ)",
+        "en": "YuYu Hakusho (1992 TV series)"
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-213658",
+    "medium": "anime",
+    "title": {
+      "zh": "Ace of the Diamond act II -Second Season-",
+      "original": "ダイヤのA actⅡ -Second Season- 第2クール"
+    },
+    "year": 2026,
+    "format": "TV",
+    "ids": {
+      "bangumi": null,
+      "mal": 64505,
+      "anilist": 213658
+    },
+    "aliases": [
+      "Diamond no Ace act II: Second Season Part 2",
+      "Ace of the Diamond act II -Second Season-",
+      "ダイヤのA actⅡ -Second Season- 第2クール"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": null
   },
   {
     "id": "anime:anilist-132420",
@@ -7685,6 +6678,982 @@
     "series": null,
     "publication": null,
     "wikidata": null
+  },
+  {
+    "id": "anime:bangumi-110148",
+    "medium": "anime",
+    "title": {
+      "zh": "怪诞小镇 第二季",
+      "original": "Gravity Falls Season 2"
+    },
+    "year": 2014,
+    "format": "TV",
+    "ids": {
+      "bangumi": 110148,
+      "mal": null,
+      "anilist": null
+    },
+    "aliases": [
+      "怪诞小镇 第二季",
+      "Gravity Falls Season 2",
+      "怪诞小镇 第二季",
+      "神秘小鎮大冒險 第二季"
+    ],
+    "scores": {
+      "bangumi": 8.3
+    },
+    "series": null,
+    "publication": null
+  },
+  {
+    "id": "anime:bangumi-11577",
+    "medium": "anime",
+    "title": {
+      "zh": "偶像大师",
+      "original": "THE IDOLM@STER"
+    },
+    "year": 2011,
+    "format": "TV",
+    "ids": {
+      "bangumi": 11577,
+      "mal": null,
+      "anilist": null
+    },
+    "aliases": [
+      "偶像大师",
+      "THE IDOLM@STER",
+      "偶像大师",
+      "爱马仕",
+      "アイドルマスター"
+    ],
+    "scores": {
+      "bangumi": 8.3
+    },
+    "series": null,
+    "publication": null
+  },
+  {
+    "id": "anime:bangumi-72266",
+    "medium": "anime",
+    "title": {
+      "zh": "少女与战车 剧场版",
+      "original": "ガールズ＆パンツァー 劇場版"
+    },
+    "year": 2015,
+    "format": "剧场版",
+    "ids": {
+      "bangumi": 72266,
+      "mal": null,
+      "anilist": null
+    },
+    "aliases": [
+      "少女与战车 剧场版",
+      "ガールズ＆パンツァー 劇場版",
+      "少女与战车 剧场版",
+      "Girls und Panzer der Film"
+    ],
+    "scores": {
+      "bangumi": 8.3
+    },
+    "series": null,
+    "publication": null
+  },
+  {
+    "id": "anime:bangumi-124341",
+    "medium": "anime",
+    "title": {
+      "zh": "水星领航员 The AVVENIRE",
+      "original": "ARIA The AVVENIRE"
+    },
+    "year": 2015,
+    "format": "OVA",
+    "ids": {
+      "bangumi": 124341,
+      "mal": null,
+      "anilist": null
+    },
+    "aliases": [
+      "水星领航员 The AVVENIRE",
+      "ARIA The AVVENIRE",
+      "水星领航员 The AVVENIRE",
+      "アリア ジ アッヴェニーレ"
+    ],
+    "scores": {
+      "bangumi": 8.3
+    },
+    "series": null,
+    "publication": null
+  },
+  {
+    "id": "anime:bangumi-8621",
+    "medium": "anime",
+    "title": {
+      "zh": "战斗之魂Brave",
+      "original": "バトルスピリッツ ブレイヴ"
+    },
+    "year": 2010,
+    "format": "TV",
+    "ids": {
+      "bangumi": 8621,
+      "mal": null,
+      "anilist": null
+    },
+    "aliases": [
+      "战斗之魂Brave",
+      "バトルスピリッツ ブレイヴ",
+      "战斗之魂Brave",
+      "Battle Spirits Brave"
+    ],
+    "scores": {
+      "bangumi": 8.3
+    },
+    "series": null,
+    "publication": null
+  },
+  {
+    "id": "anime:bangumi-822",
+    "medium": "anime",
+    "title": {
+      "zh": "FLCL",
+      "original": "フリクリ"
+    },
+    "year": 2000,
+    "format": "OVA",
+    "ids": {
+      "bangumi": 822,
+      "mal": null,
+      "anilist": null
+    },
+    "aliases": [
+      "FLCL",
+      "フリクリ",
+      "FLCL",
+      "フリクリ",
+      "特别的她",
+      "求恋期",
+      "Fooly Cooly",
+      "First Love Cyber Love"
+    ],
+    "scores": {
+      "bangumi": 8.3
+    },
+    "series": null,
+    "publication": null
+  },
+  {
+    "id": "anime:anilist-204080",
+    "medium": "anime",
+    "title": {
+      "zh": "IRIS OUT",
+      "original": "IRIS OUT"
+    },
+    "year": 2025,
+    "format": "ONA",
+    "ids": {
+      "bangumi": null,
+      "mal": null,
+      "anilist": 204080
+    },
+    "aliases": [
+      "IRIS OUT",
+      "IRIS OUT",
+      "レゼダンス",
+      "Reze Dance"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": null
+  },
+  {
+    "id": "anime:anilist-12365",
+    "medium": "anime",
+    "title": {
+      "zh": "爆漫王。3",
+      "original": "バクマン。3"
+    },
+    "year": 2012,
+    "format": "TV",
+    "ids": {
+      "bangumi": 33352,
+      "mal": 12365,
+      "anilist": 12365
+    },
+    "aliases": [
+      "Bakuman. 3",
+      "バクマン。3",
+      "バクマン。第3シリーズ",
+      "Bakuman. 3rd Series",
+      "爆漫王。3",
+      "食梦者 第三期",
+      "爆漫王 第三季",
+      "爆漫 第三季"
+    ],
+    "scores": {
+      "anilist": 8.3,
+      "bangumi": 8.2
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q11327594",
+      "articles": {
+        "ja": "バクマン。 (アニメ)",
+        "en": null
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-20526",
+    "medium": "anime",
+    "title": {
+      "zh": "虫师 特別篇 蚀日之翳",
+      "original": "蟲師 特別篇「日蝕む翳」"
+    },
+    "year": 2014,
+    "format": "SPECIAL",
+    "ids": {
+      "bangumi": 88473,
+      "mal": 21329,
+      "anilist": 20526
+    },
+    "aliases": [
+      "Mushishi: Hihamukage",
+      "MUSHI-SHI OVA",
+      "蟲師 特別篇「日蝕む翳」",
+      "Mushi-shi Tokubetsu-hen: Hihamu Kage",
+      "MUSHI-SHI: The Shadow that Devours the Sun",
+      "MUSHI-SHI: L'ombre qui dévore le soleil",
+      "虫师 特別篇 蚀日之翳",
+      "蟲師 特別篇 日蝕む翳",
+      "蟲師 日蝕む翳"
+    ],
+    "scores": {
+      "anilist": 8.3,
+      "bangumi": 8.2
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q135195361",
+      "articles": {
+        "ja": "蟲師 特別篇「日蝕む翳」",
+        "en": null
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-33",
+    "medium": "anime",
+    "title": {
+      "zh": "剑风传奇",
+      "original": "剣風伝奇ベルセルク"
+    },
+    "year": 1997,
+    "format": "TV",
+    "ids": {
+      "bangumi": 696,
+      "mal": 33,
+      "anilist": 33
+    },
+    "aliases": [
+      "Kenpuu Denki Berserk",
+      "Berserk",
+      "剣風伝奇ベルセルク",
+      "Kenfu Denki Berserk",
+      "Sword-Wind Chronicle Berserk",
+      "Berserk (1997)",
+      "Берсерк",
+      "剑风传奇",
+      "剑风传奇(1997)",
+      "BERSERK",
+      "烙印勇士",
+      "烙印战士"
+    ],
+    "scores": {
+      "anilist": 8.4,
+      "bangumi": 8.1
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q18559016",
+      "articles": {
+        "ja": "剣風伝奇ベルセルク",
+        "en": "Berserk (1997 TV series)"
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-16498",
+    "medium": "anime",
+    "title": {
+      "zh": "进击的巨人",
+      "original": "進撃の巨人"
+    },
+    "year": 2013,
+    "format": "TV",
+    "ids": {
+      "bangumi": 55770,
+      "mal": 16498,
+      "anilist": 16498
+    },
+    "aliases": [
+      "Shingeki no Kyojin",
+      "Attack on Titan",
+      "進撃の巨人",
+      "SnK",
+      "AoT",
+      "Ataque a los Titanes",
+      "Ataque dos Titãs",
+      "L'Attacco dei Giganti",
+      "מתקפת הטיטאנים",
+      "进击的巨人",
+      "L’Attaque des Titans",
+      "الهجوم على العمالقة",
+      "ผ่าพิภพไททัน",
+      "حمله به تایتان",
+      "Ataque de Titãs",
+      "Atak Tytanów",
+      "Атака титанов",
+      "Đại Chiến Titan",
+      "Shingeki no Kyojin Gaiden: Kuinaki Sentaku",
+      "Attack on Titan: No Regrets",
+      "進撃の巨人 外伝 悔いなき選択",
+      "ผ่าพิภพไททัน ภาค OAD No Regret",
+      "ผ่าพิภพไททัน OAD ",
+      "Атака титанов: Выбор без сожалений",
+      "自由之翼",
+      "進擊的巨人"
+    ],
+    "scores": {
+      "anilist": 8.3,
+      "bangumi": 8.2
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q22126305",
+      "articles": {
+        "ja": "進撃の巨人 (アニメ)",
+        "en": "Attack on Titan (TV series)"
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-21399",
+    "medium": "anime",
+    "title": {
+      "zh": "伤物语〈Ⅱ 热血篇〉",
+      "original": "傷物語〈Ⅱ熱血篇〉"
+    },
+    "year": 2016,
+    "format": "MOVIE",
+    "ids": {
+      "bangumi": 148036,
+      "mal": 31757,
+      "anilist": 21399
+    },
+    "aliases": [
+      "Kizumonogatari II: Nekketsu-hen",
+      "Kizumonogatari Part 2: Nekketsu",
+      "傷物語〈Ⅱ熱血篇〉",
+      "Wound Tale 2: Hot Blood",
+      "伤物语〈Ⅱ 热血篇〉",
+      "傷物語〈Ⅱ 熱血篇〉",
+      "傷物語 Ⅱ 熱血篇",
+      "伤物语 Ⅱ 热血篇",
+      "傷物語〈II 熱血篇〉",
+      "伤物语〈II 热血篇〉",
+      "Damaged Goods Story Part 2: Hot Blood"
+    ],
+    "scores": {
+      "anilist": 8.5,
+      "bangumi": 8
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q26720465",
+      "articles": {
+        "ja": null,
+        "en": "Kizumonogatari Part 2: Nekketsu"
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-10379",
+    "medium": "anime",
+    "title": {
+      "zh": "夏目友人帐 叁",
+      "original": "夏目友人帳 参"
+    },
+    "year": 2011,
+    "format": "TV",
+    "ids": {
+      "bangumi": 12536,
+      "mal": 10379,
+      "anilist": 10379
+    },
+    "aliases": [
+      "Natsume Yuujinchou San",
+      "Natsume's Book of Friends Season 3",
+      "夏目友人帳 参",
+      "Natsume Yuujinchou Three",
+      "Natsume Yuujinchou 3",
+      "Natsume Yujincho 3",
+      "O Livro de Amigos de Natsume 3",
+      "夏目友人帐 叁",
+      "夏目友人帐 三"
+    ],
+    "scores": {
+      "anilist": 8.4,
+      "bangumi": 8.1
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q120141835",
+      "articles": {
+        "ja": null,
+        "en": null
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-210031",
+    "medium": "anime",
+    "title": {
+      "zh": "相反的你和我 第二季",
+      "original": "正反対な君と僕 第2期"
+    },
+    "year": 2026,
+    "format": "TV",
+    "ids": {
+      "bangumi": 638497,
+      "mal": 63832,
+      "anilist": 210031
+    },
+    "aliases": [
+      "Seihantai na Kimi to Boku 2nd Season",
+      "You and I Are Polar Opposites Season 2",
+      "正反対な君と僕 第2期",
+      "ลุ้นรักฉบับคู่ต่างขั้ว ซีซัน 2",
+      "Przeciwieństwa do szaleństwa Sezon 2",
+      "相反的你和我 第二季"
+    ],
+    "scores": {
+      "anilist": 8.4,
+      "bangumi": 8.1
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q138821500",
+      "articles": {
+        "ja": null,
+        "en": null
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-109403",
+    "medium": "anime",
+    "title": {
+      "zh": "悠哉日常大王 Nonstop",
+      "original": "のんのんびより のんすとっぷ"
+    },
+    "year": 2021,
+    "format": "TV",
+    "ids": {
+      "bangumi": 282684,
+      "mal": 39808,
+      "anilist": 109403
+    },
+    "aliases": [
+      "Non Non Biyori: Nonstop",
+      "Non Non Biyori Nonstop",
+      "のんのんびより のんすとっぷ",
+      "สาวใสหัวใจบ้านทุ่ง ภาค 3",
+      "悠哉日常大王 Nonstop",
+      "悠哉日常大王 第三季"
+    ],
+    "scores": {
+      "anilist": 8.3,
+      "bangumi": 8.2
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q104766973",
+      "articles": {
+        "ja": null,
+        "en": null
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-11741",
+    "medium": "anime",
+    "title": {
+      "zh": "Fate/Zero",
+      "original": "Fate/Zero 2ndシーズン"
+    },
+    "year": 2012,
+    "format": "TV",
+    "ids": {
+      "bangumi": 10639,
+      "mal": 11741,
+      "anilist": 11741
+    },
+    "aliases": [
+      "Fate/Zero 2nd Season",
+      "Fate/Zero Season 2",
+      "Fate/Zero 2ndシーズン",
+      "フェイト/ゼロ 2ndシーズン",
+      "F/Z",
+      "Судьба/Начало 2",
+      "Fate/Zero",
+      "Fate/Zero (2012)",
+      "FZ",
+      "命运开始之夜",
+      "命运之夜前传",
+      "命运守护夜前传",
+      "命运停驻之夜前传",
+      "命运之零",
+      "命运初始",
+      "フェイト/ゼロ"
+    ],
+    "scores": {
+      "anilist": 8.4,
+      "bangumi": 8.1
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q96500220",
+      "articles": {
+        "ja": null,
+        "en": "Zero (TV series)"
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-102883",
+    "medium": "anime",
+    "title": {
+      "zh": "JOJO的奇妙冒险 黄金之风",
+      "original": "ジョジョの奇妙な冒険 黄金の風"
+    },
+    "year": 2018,
+    "format": "TV",
+    "ids": {
+      "bangumi": 235128,
+      "mal": 37991,
+      "anilist": 102883
+    },
+    "aliases": [
+      "JoJo no Kimyou na Bouken: Ougon no Kaze",
+      "JoJo's Bizarre Adventure: Golden Wind",
+      "ジョジョの奇妙な冒険 黄金の風",
+      "JoJo's Bizarre Adventure Part 5",
+      "JoJo's Bizarre Adventure: Vento Aureo",
+      "Le Bizzarre Avventure Di GioGio: Vento Aureo",
+      "مغامرات جوجو العجيبة: الرياح الذهبية",
+      "Невероятные приключения ДжоДжо: Золотой ветер",
+      "JOJO的奇妙冒险 黄金之风",
+      "JoJo`s Bizarre Adventure: Golden Wind",
+      "JOJO5"
+    ],
+    "scores": {
+      "anilist": 8.5,
+      "bangumi": 8
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q55615102",
+      "articles": {
+        "ja": null,
+        "en": "JoJo's Bizarre Adventure: Golden Wind"
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-20799",
+    "medium": "anime",
+    "title": {
+      "zh": "JOJO的奇妙冒险 星尘斗士 埃及篇",
+      "original": "ジョジョの奇妙な冒険 スターダストクルセイダース エジプト編"
+    },
+    "year": 2015,
+    "format": "TV",
+    "ids": {
+      "bangumi": 113292,
+      "mal": 26055,
+      "anilist": 20799
+    },
+    "aliases": [
+      "JoJo no Kimyou na Bouken: Stardust Crusaders - Egypt-hen",
+      "JoJo's Bizarre Adventure: Stardust Crusaders - Battle in Egypt",
+      "ジョジョの奇妙な冒険 スターダストクルセイダース エジプト編",
+      "Dai San Bu Kujo Jotaro: Mirai e no Isan",
+      "JoJo's Bizarre Adventure: Stardust Crusaders 2nd Season",
+      "JoJo no Kimyou na Bouken: Stardust Crusaders 2nd Season",
+      "JoJo's Bizarre Adventure Part 3: Stardust Crusaders - Battle in Egypt",
+      "JoJo no Kimyou na Bouken Part 3: Stardust Crusaders - Egypt-hen",
+      "JoJo's Bizarre Adventure: Stardust Crusaders - Egypt Arc",
+      "Le bizzarre avventure di JoJo: Stardust Crusaders",
+      "JoJo's Bizarre Adventure: Stardust Crusaders – Starcie w Egipcie",
+      "JOJO的奇妙冒险 星尘斗士 埃及篇",
+      "JOJO的奇妙冒险 星尘十字军 埃及篇",
+      "JOJO3（下）",
+      "JoJo no Kimyou na Bouken: Stardust Crusaders (2015)",
+      "JoJo`s Bizarre Adventure: Stardust Crusaders - Battle in Egypt"
+    ],
+    "scores": {
+      "anilist": 8.3,
+      "bangumi": 8.2
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": null
+  },
+  {
+    "id": "anime:anilist-201903",
+    "medium": "anime",
+    "title": {
+      "zh": "超辉夜姬！",
+      "original": "超かぐや姫！"
+    },
+    "year": 2026,
+    "format": "ONA",
+    "ids": {
+      "bangumi": 604826,
+      "mal": 62896,
+      "anilist": 201903
+    },
+    "aliases": [
+      "Chou Kaguya-hime!",
+      "Cosmic Princess Kaguya!",
+      "超かぐや姫！",
+      "La princesa Kaguya del cosmos",
+      "‫كاغويا أميرة الفضاء!",
+      "超时空辉耀姬！",
+      "Kaguya, princesse cosmique",
+      "Κοσμική Πριγκίπισσα Καγκούγια!",
+      "초(超) 가구야 공주!",
+      "Kaguya: A Princesa Espacial",
+      "Cosmica prințesă Kaguya!",
+      "เจ้าหญิงกระบอกไม้ไผ่ ในโลกเมตาเวิร์ส",
+      "Космическая принцесса Кагуя!",
+      "CPK",
+      "הנסיכה הקוסמית קאגויה",
+      "Kaguya – Công chúa vũ trụ!",
+      "超辉夜姬！",
+      "Chou Kaguya hime!",
+      "超时空辉夜姬！",
+      "超時空輝耀姬！"
+    ],
+    "scores": {
+      "anilist": 8.4,
+      "bangumi": 8
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q136708889",
+      "articles": {
+        "ja": "超かぐや姫!",
+        "en": "Cosmic Princess Kaguya!"
+      }
+    }
+  },
+  {
+    "id": "anime:bangumi-315",
+    "medium": "anime",
+    "title": {
+      "zh": "钢之炼金术师",
+      "original": "鋼の錬金術師"
+    },
+    "year": 2003,
+    "format": "TV",
+    "ids": {
+      "bangumi": 315,
+      "mal": 121,
+      "anilist": 121
+    },
+    "aliases": [
+      "钢之炼金术师",
+      "鋼の錬金術師",
+      "钢之炼金术师",
+      "Fullmetal Alchemist",
+      "Hagane no Renkinjutsushi",
+      "弹珠小金刚"
+    ],
+    "scores": {
+      "bangumi": 8.2
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q711257",
+      "articles": {
+        "ja": "鋼の錬金術師 (アニメ)",
+        "en": "Fullmetal Alchemist (TV series)"
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-14397",
+    "medium": "anime",
+    "title": {
+      "zh": "歌牌情缘 第二季",
+      "original": "ちはやふる 2"
+    },
+    "year": 2013,
+    "format": "TV",
+    "ids": {
+      "bangumi": 41568,
+      "mal": 14397,
+      "anilist": 14397
+    },
+    "aliases": [
+      "Chihayafuru 2",
+      "ちはやふる 2",
+      "Chihayafull 2",
+      "歌牌情缘 第二季",
+      "ちはやふる2",
+      "花牌情缘 第二季"
+    ],
+    "scores": {
+      "anilist": 8.3,
+      "bangumi": 8.1
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q127115930",
+      "articles": {
+        "ja": null,
+        "en": null
+      }
+    }
+  },
+  {
+    "id": "anime:bangumi-995",
+    "medium": "anime",
+    "title": {
+      "zh": "欢迎加入NHK！",
+      "original": "N・H・Kにようこそ！"
+    },
+    "year": 2006,
+    "format": "TV",
+    "ids": {
+      "bangumi": 995,
+      "mal": 1210,
+      "anilist": 1210
+    },
+    "aliases": [
+      "欢迎加入NHK！",
+      "N・H・Kにようこそ！",
+      "欢迎加入NHK！",
+      "欢迎加入N・H・K！",
+      "欢迎来到NHK！"
+    ],
+    "scores": {
+      "bangumi": 8.2
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q112205769",
+      "articles": {
+        "ja": null,
+        "en": null
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-4282",
+    "medium": "anime",
+    "title": {
+      "zh": "剧场版 空之境界 第七章 杀人考察（后）",
+      "original": "空の境界 矛盾螺旋"
+    },
+    "year": 2008,
+    "format": "MOVIE",
+    "ids": {
+      "bangumi": 1333,
+      "mal": 4282,
+      "anilist": 4282
+    },
+    "aliases": [
+      "Kara no Kyoukai: Mujun Rasen",
+      "the Garden of sinners Chapter 5: Paradox Paradigm",
+      "空の境界 矛盾螺旋",
+      "剧场版 空之境界 第五章 矛盾螺旋",
+      "劇場版 空の境界 第五章 矛盾螺旋",
+      "공의 경계",
+      "Gekijouban Kara no Kyoukai",
+      "the Garden of sinners: Paradox Paradigm.",
+      "剧场版 空之境界 第七章 杀人考察（后）",
+      "劇場版 空の境界 第七章 殺人考察(後)",
+      "the Garden of sinners: ......not nothing heart.",
+      "Gekijô ban Kara no kyôkai: Satsujin kôsatsu"
+    ],
+    "scores": {
+      "anilist": 8.4,
+      "bangumi": 8
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q16839668",
+      "articles": {
+        "ja": null,
+        "en": "The Garden of Sinners: Paradox Spiral"
+      }
+    }
+  },
+  {
+    "id": "anime:anilist-100643",
+    "medium": "anime",
+    "title": {
+      "zh": "来自深渊 深沉灵魂的黎明",
+      "original": "メイドインアビス 深き魂の黎明"
+    },
+    "year": 2020,
+    "format": "MOVIE",
+    "ids": {
+      "bangumi": 230914,
+      "mal": 36862,
+      "anilist": 100643
+    },
+    "aliases": [
+      "Made in Abyss: Fukaki Tamashii no Reimei",
+      "Made in Abyss: Dawn of the Deep Soul",
+      "メイドインアビス 深き魂の黎明",
+      "Made in Abyss: Dawn of a Deep Soul",
+      "来自深渊 深沉灵魂的黎明",
+      "Gekijouban Made in Abyss: Fukaki Tamashii no Reimei",
+      "来自深渊 深邃的魂之黎明",
+      "来自深渊 深魂的黎明"
+    ],
+    "scores": {
+      "anilist": 8.5,
+      "bangumi": 7.9
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q100156151",
+      "articles": {
+        "ja": null,
+        "en": null
+      }
+    }
+  },
+  {
+    "id": "anime:bangumi-485",
+    "medium": "anime",
+    "title": {
+      "zh": "凉宫春日的忧郁",
+      "original": "涼宮ハルヒの憂鬱"
+    },
+    "year": 2006,
+    "format": "TV",
+    "ids": {
+      "bangumi": 485,
+      "mal": 849,
+      "anilist": 849
+    },
+    "aliases": [
+      "凉宫春日的忧郁",
+      "涼宮ハルヒの憂鬱",
+      "凉宫春日的忧郁",
+      "凉宫春日的忧郁 2006版"
+    ],
+    "scores": {
+      "bangumi": 8.2
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q10913555",
+      "articles": {
+        "ja": "涼宮ハルヒの憂鬱 (アニメ)",
+        "en": "The Melancholy of Haruhi Suzumiya"
+      }
+    }
+  },
+  {
+    "id": "anime:bangumi-9565",
+    "medium": "anime",
+    "title": {
+      "zh": "龙珠",
+      "original": "ドラゴンボール"
+    },
+    "year": 1986,
+    "format": "TV",
+    "ids": {
+      "bangumi": 9565,
+      "mal": 223,
+      "anilist": 223
+    },
+    "aliases": [
+      "龙珠",
+      "ドラゴンボール",
+      "龙珠",
+      "DRAGON BALL",
+      "七龙珠"
+    ],
+    "scores": {
+      "bangumi": 8.2
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q239506",
+      "articles": {
+        "ja": "ドラゴンボール (アニメ)",
+        "en": "Dragon Ball (TV series)"
+      }
+    }
+  },
+  {
+    "id": "anime:bangumi-9005",
+    "medium": "anime",
+    "title": {
+      "zh": "龙珠Z",
+      "original": "ドラゴンボールZ"
+    },
+    "year": 1989,
+    "format": "TV",
+    "ids": {
+      "bangumi": 9005,
+      "mal": 813,
+      "anilist": 813
+    },
+    "aliases": [
+      "龙珠Z",
+      "ドラゴンボールZ",
+      "龙珠Z",
+      "七龙珠Z"
+    ],
+    "scores": {
+      "bangumi": 8.2
+    },
+    "series": null,
+    "publication": null,
+    "wikidata": {
+      "id": "Q477916",
+      "articles": {
+        "ja": "ドラゴンボールZ",
+        "en": "Dragon Ball Z"
+      }
+    }
   },
   {
     "id": "manga:bangumi-18462",
@@ -8101,7 +8070,7 @@
       }
     },
     "scores": {
-      "bangumi": 8.7,
+      "bangumi": 8.6,
       "mal": 8.96,
       "anilist": 9.1
     },
@@ -9064,6 +9033,44 @@
     }
   },
   {
+    "id": "manga:bangumi-10924",
+    "medium": "manga",
+    "title": {
+      "zh": "五星物语",
+      "original": "ファイブスター物語"
+    },
+    "year": 1987,
+    "format": "漫画",
+    "ids": {
+      "bangumi": 10924,
+      "mal": 1659,
+      "anilist": 31659
+    },
+    "aliases": [
+      "五星物语",
+      "ファイブスター物語",
+      "五星物语",
+      "The Five Star Stories",
+      "FSS"
+    ],
+    "scores": {
+      "bangumi": 8.7
+    },
+    "series": true,
+    "publication": {
+      "status": null,
+      "volumes": null,
+      "endYear": null
+    },
+    "wikidata": {
+      "id": "Q776403",
+      "articles": {
+        "ja": "ファイブスター物語",
+        "en": "The Five Star Stories"
+      }
+    }
+  },
+  {
     "id": "manga:anilist-117620",
     "medium": "manga",
     "title": {
@@ -9587,43 +9594,6 @@
     }
   },
   {
-    "id": "manga:bangumi-236135",
-    "medium": "manga",
-    "title": {
-      "zh": "51区",
-      "original": "エリア51"
-    },
-    "year": 2011,
-    "format": "漫画",
-    "ids": {
-      "bangumi": 236135,
-      "mal": 72641,
-      "anilist": 86210
-    },
-    "aliases": [
-      "51区",
-      "エリア51",
-      "51区",
-      "Area51"
-    ],
-    "scores": {
-      "bangumi": 8.6
-    },
-    "series": true,
-    "publication": {
-      "status": null,
-      "volumes": 15,
-      "endYear": null
-    },
-    "wikidata": {
-      "id": "Q11290874",
-      "articles": {
-        "ja": "エリア51 (漫画)",
-        "en": null
-      }
-    }
-  },
-  {
     "id": "manga:anilist-86218",
     "medium": "manga",
     "title": {
@@ -9670,6 +9640,82 @@
       "status": "FINISHED",
       "volumes": 8,
       "endYear": 2019
+    }
+  },
+  {
+    "id": "manga:anilist-41054",
+    "medium": "manga",
+    "title": {
+      "zh": "Billy Bat",
+      "original": "ビリーバット"
+    },
+    "year": 2008,
+    "format": "MANGA",
+    "ids": {
+      "bangumi": 28273,
+      "mal": 11054,
+      "anilist": 41054
+    },
+    "aliases": [
+      "Billy Bat",
+      "Billy Bat",
+      "ビリーバット",
+      "BILLY BAT比利蝙蝠"
+    ],
+    "scores": {
+      "anilist": 8.6
+    },
+    "series": null,
+    "publication": {
+      "status": "FINISHED",
+      "volumes": 20,
+      "endYear": 2016
+    },
+    "wikidata": {
+      "id": "Q594758",
+      "articles": {
+        "ja": "BILLY BAT",
+        "en": "Billy Bat"
+      }
+    }
+  },
+  {
+    "id": "manga:anilist-31133",
+    "medium": "manga",
+    "title": {
+      "zh": "Dorohedoro",
+      "original": "ドロヘドロ"
+    },
+    "year": 2000,
+    "format": "MANGA",
+    "ids": {
+      "bangumi": 266301,
+      "mal": 1133,
+      "anilist": 31133
+    },
+    "aliases": [
+      "Dorohedoro",
+      "Dorohedoro",
+      "ドロヘドロ",
+      "דורוהדורו",
+      "도로헤도로",
+      "Дорохедоро"
+    ],
+    "scores": {
+      "anilist": 8.6
+    },
+    "series": null,
+    "publication": {
+      "status": "FINISHED",
+      "volumes": 23,
+      "endYear": 2018
+    },
+    "wikidata": {
+      "id": "Q92554",
+      "articles": {
+        "ja": "ドロヘドロ",
+        "en": "Dorohedoro"
+      }
     }
   },
   {
@@ -9770,6 +9816,51 @@
     }
   },
   {
+    "id": "manga:anilist-97553",
+    "medium": "manga",
+    "title": {
+      "zh": "Three Days of Happiness",
+      "original": "寿命を買い取ってもらった。一年につき、一万円で。"
+    },
+    "year": 2016,
+    "format": "MANGA",
+    "ids": {
+      "bangumi": 188263,
+      "mal": 100448,
+      "anilist": 97553
+    },
+    "aliases": [
+      "Jumyou wo Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de.",
+      "Three Days of Happiness",
+      "寿命を買い取ってもらった。一年につき、一万円で。",
+      "Mikkakan no Koufuku",
+      "I sold my life for ten thousand yen per year.",
+      "Sprzedałem swoje życie za 10 000 jenów rocznie",
+      "Il prezzo di una vita.",
+      "以一年一萬圓的價格，賣掉我剩餘的壽命。",
+      " Ich habe mein Leben für 10.000 Yen pro Jahr verkauft",
+      "Ba ngày hạnh phúc",
+      "Le prix du reste de ma vie",
+      "El precio de mi vida"
+    ],
+    "scores": {
+      "anilist": 8.6
+    },
+    "series": null,
+    "publication": {
+      "status": "FINISHED",
+      "volumes": 3,
+      "endYear": 2017
+    },
+    "wikidata": {
+      "id": "Q131457023",
+      "articles": {
+        "ja": null,
+        "en": null
+      }
+    }
+  },
+  {
     "id": "manga:bangumi-16985",
     "medium": "manga",
     "title": {
@@ -9803,44 +9894,6 @@
       "status": null,
       "volumes": 10,
       "endYear": null
-    }
-  },
-  {
-    "id": "manga:bangumi-78670",
-    "medium": "manga",
-    "title": {
-      "zh": "最后一局",
-      "original": "ラストイニング"
-    },
-    "year": 2004,
-    "format": "漫画",
-    "ids": {
-      "bangumi": 78670,
-      "mal": null,
-      "anilist": 46555
-    },
-    "aliases": [
-      "最后一局",
-      "ラストイニング",
-      "最后一局",
-      "最後一局",
-      "Last Inning"
-    ],
-    "scores": {
-      "bangumi": 8.6
-    },
-    "series": true,
-    "publication": {
-      "status": null,
-      "volumes": 44,
-      "endYear": null
-    },
-    "wikidata": {
-      "id": "Q6494426",
-      "articles": {
-        "ja": "ラストイニング",
-        "en": "Last Inning"
-      }
     }
   },
   {
@@ -10127,52 +10180,6 @@
     "wikidata": null
   },
   {
-    "id": "manga:anilist-30044",
-    "medium": "manga",
-    "title": {
-      "zh": "银魂",
-      "original": "銀魂"
-    },
-    "year": 2003,
-    "format": "MANGA",
-    "ids": {
-      "bangumi": 4705,
-      "mal": 44,
-      "anilist": 30044
-    },
-    "wikidata": {
-      "id": "Q764135",
-      "articles": {
-        "ja": "銀魂",
-        "en": "Gintama"
-      }
-    },
-    "scores": {
-      "mal": 8.65,
-      "anilist": 8.7,
-      "bangumi": 8.4
-    },
-    "aliases": [
-      "Gin Tama",
-      "銀魂",
-      "Gintama",
-      "Dandelion",
-      "Shiro Kuro",
-      "Black and White",
-      "גינטמה",
-      "กินทามะ",
-      "银魂",
-      "銀魂-ぎんたま-",
-      "은혼"
-    ],
-    "series": true,
-    "publication": {
-      "status": "FINISHED",
-      "volumes": 77,
-      "endYear": 2019
-    }
-  },
-  {
     "id": "manga:bangumi-32693",
     "medium": "manga",
     "title": {
@@ -10369,6 +10376,52 @@
     }
   },
   {
+    "id": "manga:anilist-30044",
+    "medium": "manga",
+    "title": {
+      "zh": "银魂",
+      "original": "銀魂"
+    },
+    "year": 2003,
+    "format": "MANGA",
+    "ids": {
+      "bangumi": 4705,
+      "mal": 44,
+      "anilist": 30044
+    },
+    "wikidata": {
+      "id": "Q764135",
+      "articles": {
+        "ja": "銀魂",
+        "en": "Gintama"
+      }
+    },
+    "scores": {
+      "mal": 8.65,
+      "anilist": 8.6,
+      "bangumi": 8.4
+    },
+    "aliases": [
+      "Gin Tama",
+      "銀魂",
+      "Gintama",
+      "Dandelion",
+      "Shiro Kuro",
+      "Black and White",
+      "גינטמה",
+      "กินทามะ",
+      "银魂",
+      "銀魂-ぎんたま-",
+      "은혼"
+    ],
+    "series": true,
+    "publication": {
+      "status": "FINISHED",
+      "volumes": 77,
+      "endYear": 2019
+    }
+  },
+  {
     "id": "manga:anilist-46765",
     "medium": "manga",
     "title": {
@@ -10545,6 +10598,46 @@
     }
   },
   {
+    "id": "manga:bangumi-7699",
+    "medium": "manga",
+    "title": {
+      "zh": "校园迷糊大王",
+      "original": "スクールランブル"
+    },
+    "year": 2003,
+    "format": "漫画",
+    "ids": {
+      "bangumi": 7699,
+      "mal": 160,
+      "anilist": 30160
+    },
+    "aliases": [
+      "校园迷糊大王",
+      "スクールランブル",
+      "校园迷糊大王",
+      "School Rumble",
+      "喧嚣学院",
+      "スクラン",
+      "SR"
+    ],
+    "scores": {
+      "bangumi": 8.5
+    },
+    "series": true,
+    "publication": {
+      "status": null,
+      "volumes": 22,
+      "endYear": null
+    },
+    "wikidata": {
+      "id": "Q482472",
+      "articles": {
+        "ja": "スクールランブル",
+        "en": "School Rumble"
+      }
+    }
+  },
+  {
     "id": "manga:anilist-44483",
     "medium": "manga",
     "title": {
@@ -10657,7 +10750,6 @@
     },
     "aliases": [
       "Eleceed",
-      "Eleceed",
       "일렉시드",
       "Eleceed: Velocidad eléctrica",
       "觉醒吧，铲屎官！",
@@ -10677,6 +10769,47 @@
       "articles": {
         "ja": "エレキシード",
         "en": "Eleceed"
+      }
+    }
+  },
+  {
+    "id": "manga:anilist-30102",
+    "medium": "manga",
+    "title": {
+      "zh": "Fruits Basket",
+      "original": "フルーツバスケット"
+    },
+    "year": 1998,
+    "format": "MANGA",
+    "ids": {
+      "bangumi": 517,
+      "mal": 102,
+      "anilist": 30102
+    },
+    "aliases": [
+      "Fruits Basket",
+      "Fruits Basket",
+      "フルーツバスケット",
+      "Furuba",
+      "Fruba",
+      "フルバ",
+      "水果篮子",
+      "후르츠 바스켓 "
+    ],
+    "scores": {
+      "anilist": 8.5
+    },
+    "series": null,
+    "publication": {
+      "status": "FINISHED",
+      "volumes": 23,
+      "endYear": 2006
+    },
+    "wikidata": {
+      "id": "Q216204",
+      "articles": {
+        "ja": "フルーツバスケット (漫画)",
+        "en": "Fruits Basket"
       }
     }
   },
@@ -11602,6 +11735,50 @@
     }
   },
   {
+    "id": "manga:anilist-105778",
+    "medium": "manga",
+    "title": {
+      "zh": "Chainsaw Man",
+      "original": "チェンソーマン"
+    },
+    "year": 2018,
+    "format": "MANGA",
+    "ids": {
+      "bangumi": 268279,
+      "mal": 116778,
+      "anilist": 105778
+    },
+    "aliases": [
+      "Chainsaw Man",
+      "Chainsaw Man",
+      "チェンソーマン",
+      "CSM",
+      "رجل المنشار",
+      "Человек-бензопила",
+      "체인소 맨",
+      "鏈鋸人",
+      "电锯人",
+      "มนุษย์เลื่อยยนต์",
+      "Testere Adam"
+    ],
+    "scores": {
+      "anilist": 8.4
+    },
+    "series": null,
+    "publication": {
+      "status": "FINISHED",
+      "volumes": 24,
+      "endYear": 2026
+    },
+    "wikidata": {
+      "id": "Q65240543",
+      "articles": {
+        "ja": "チェンソーマン",
+        "en": "Chainsaw Man"
+      }
+    }
+  },
+  {
     "id": "manga:anilist-87347",
     "medium": "manga",
     "title": {
@@ -11616,7 +11793,6 @@
       "anilist": 87347
     },
     "aliases": [
-      "Given",
       "Given",
       "ギヴン",
       "GIVEN 被贈與的未來",
@@ -11636,6 +11812,83 @@
       "articles": {
         "ja": "ギヴン",
         "en": "Given (manga)"
+      }
+    }
+  },
+  {
+    "id": "manga:anilist-104241",
+    "medium": "manga",
+    "title": {
+      "zh": "How Do We Relationship?",
+      "original": "付き合ってあげてもいいかな"
+    },
+    "year": 2018,
+    "format": "MANGA",
+    "ids": {
+      "bangumi": 257720,
+      "mal": 117020,
+      "anilist": 104241
+    },
+    "aliases": [
+      "Tsukiatte Agete mo Ii ka na",
+      "How Do We Relationship?",
+      "付き合ってあげてもいいかな",
+      "Tsukiatte Agete mo Ii kana",
+      "So, Do You Wanna Go Out, Or?",
+      "Lust auf ein Date?",
+      "ลองใจให้ตกหลุมรัก"
+    ],
+    "scores": {
+      "anilist": 8.4
+    },
+    "series": null,
+    "publication": {
+      "status": "FINISHED",
+      "volumes": 14,
+      "endYear": 2025
+    },
+    "wikidata": {
+      "id": "Q65248573",
+      "articles": {
+        "ja": "付き合ってあげてもいいかな",
+        "en": "How Do We Relationship?"
+      }
+    }
+  },
+  {
+    "id": "manga:bangumi-5525",
+    "medium": "manga",
+    "title": {
+      "zh": "J的故事",
+      "original": "Jの総て"
+    },
+    "year": 2004,
+    "format": "漫画",
+    "ids": {
+      "bangumi": 5525,
+      "mal": 16276,
+      "anilist": 46276
+    },
+    "aliases": [
+      "J的故事",
+      "Jの総て",
+      "J的故事",
+      "关于J的一切"
+    ],
+    "scores": {
+      "bangumi": 8.4
+    },
+    "series": true,
+    "publication": {
+      "status": null,
+      "volumes": 3,
+      "endYear": null
+    },
+    "wikidata": {
+      "id": "Q11227054",
+      "articles": {
+        "ja": "Jの総て",
+        "en": null
       }
     }
   },
@@ -11677,6 +11930,53 @@
       "articles": {
         "ja": "神様はじめました",
         "en": "Kamisama Kiss"
+      }
+    }
+  },
+  {
+    "id": "manga:anilist-87208",
+    "medium": "manga",
+    "title": {
+      "zh": "Our Dreams at Dusk: Shimanami Tasogare",
+      "original": "しまなみ誰そ彼"
+    },
+    "year": 2015,
+    "format": "MANGA",
+    "ids": {
+      "bangumi": 128749,
+      "mal": 97244,
+      "anilist": 87208
+    },
+    "aliases": [
+      "Shimanami Tasogare",
+      "Our Dreams at Dusk: Shimanami Tasogare",
+      "しまなみ誰そ彼",
+      "岛并黄昏",
+      "Éclat(s) d'âme",
+      "Sombras sobre Shimanami",
+      "Wer bist du zur blauen Stunde?",
+      "เพียงพบ บรรจบฝัน",
+      "Nasze marzenia o zmierzchu",
+      "Oltre le Onde",
+      "Shimanami Tasogare: Sonhos ao Amanhecer ",
+      "Giấc Mộng Buổi Tà Dương",
+      "島波黃昏 來者何人",
+      "Naši snovi u sumrak "
+    ],
+    "scores": {
+      "anilist": 8.4
+    },
+    "series": null,
+    "publication": {
+      "status": "FINISHED",
+      "volumes": 4,
+      "endYear": 2018
+    },
+    "wikidata": {
+      "id": "Q48746922",
+      "articles": {
+        "ja": "しまなみ誰そ彼",
+        "en": "Our Dreams at Dusk"
       }
     }
   },
@@ -13091,42 +13391,6 @@
     }
   },
   {
-    "id": "manga:bangumi-39736",
-    "medium": "manga",
-    "title": {
-      "zh": "海街日记",
-      "original": "海街diary"
-    },
-    "year": 2007,
-    "format": "漫画",
-    "ids": {
-      "bangumi": 39736,
-      "mal": 8168,
-      "anilist": 38168
-    },
-    "aliases": [
-      "海街日记",
-      "海街diary",
-      "海街日记"
-    ],
-    "scores": {
-      "bangumi": 8.3
-    },
-    "series": true,
-    "publication": {
-      "status": null,
-      "volumes": 9,
-      "endYear": null
-    },
-    "wikidata": {
-      "id": "Q7881578",
-      "articles": {
-        "ja": "海街diary",
-        "en": "Umimachi Diary"
-      }
-    }
-  },
-  {
     "id": "manga:bangumi-175554",
     "medium": "manga",
     "title": {
@@ -13450,6 +13714,49 @@
     }
   },
   {
+    "id": "manga:anilist-48200",
+    "medium": "manga",
+    "title": {
+      "zh": "Classmates",
+      "original": "卒業生"
+    },
+    "year": 2007,
+    "format": "MANGA",
+    "ids": {
+      "bangumi": 3364,
+      "mal": 18200,
+      "anilist": 48200
+    },
+    "aliases": [
+      "Sotsugyousei",
+      "Classmates",
+      "卒業生",
+      "Sotsugyosei",
+      "Sotsugyosei - Fuyu",
+      "En la misma clase",
+      "Tốt nghiệp - Mùa đông",
+      "Tốt nghiệp - Mùa xuân",
+      "Absolwenci",
+      "Formandos"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": {
+      "status": "FINISHED",
+      "volumes": 2,
+      "endYear": 2009
+    },
+    "wikidata": {
+      "id": "Q19691705",
+      "articles": {
+        "ja": "同級生 (中村明日美子の漫画)",
+        "en": "Classmates (manga)"
+      }
+    }
+  },
+  {
     "id": "manga:anilist-146983",
     "medium": "manga",
     "title": {
@@ -13509,7 +13816,6 @@
     },
     "aliases": [
       "Homunculus",
-      "Homunculus",
       "ホムンクルス",
       "Homunkurusu"
     ],
@@ -13527,6 +13833,133 @@
       "articles": {
         "ja": "ホムンクルス (漫画)",
         "en": "Homunculus (manga)"
+      }
+    }
+  },
+  {
+    "id": "manga:anilist-105747",
+    "medium": "manga",
+    "title": {
+      "zh": "I Had That Same Dream Again",
+      "original": "また、同じ夢を見ていた"
+    },
+    "year": 2017,
+    "format": "MANGA",
+    "ids": {
+      "bangumi": 223520,
+      "mal": 110160,
+      "anilist": 105747
+    },
+    "aliases": [
+      "Mata, Onaji Yume wo Miteita",
+      "I Had That Same Dream Again",
+      "また、同じ夢を見ていた",
+      "I Too Saw the Same Dream",
+      "ฝันถึงเรื่องนั้นอีกแล้ว",
+      "Znowu miałam ten sam sen",
+      "Zdál se mi zase ten stejný sen"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": {
+      "status": "FINISHED",
+      "volumes": 3,
+      "endYear": 2018
+    },
+    "wikidata": {
+      "id": "Q134469472",
+      "articles": {
+        "ja": null,
+        "en": null
+      }
+    }
+  },
+  {
+    "id": "manga:anilist-104045",
+    "medium": "manga",
+    "title": {
+      "zh": "I Want to Love You Till Your Dying Day",
+      "original": "きみが死ぬまで恋をしたい"
+    },
+    "year": 2018,
+    "format": "MANGA",
+    "ids": {
+      "bangumi": 254437,
+      "mal": 115122,
+      "anilist": 104045
+    },
+    "aliases": [
+      "Kimi ga Shinu made Koi wo Shitai",
+      "I Want to Love You Till Your Dying Day",
+      "きみが死ぬまで恋をしたい",
+      "My Wish is To Fall in Love Until You Die",
+      "Love you till you die",
+      "I Want to Love You Until You Die",
+      "네가 죽을 때까지 사랑하고 싶어",
+      "與妳相戀到生命盡頭",
+      "เพียงได้รักตราบสิ้นลมหายใจ",
+      "きみ死ぬ",
+      "KimiShinu",
+      "Je veux t'aimer jusqu'à ta mort",
+      "Quero te amar até o fim"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": {
+      "status": "RELEASING",
+      "volumes": null,
+      "endYear": null
+    },
+    "wikidata": {
+      "id": "Q60990974",
+      "articles": {
+        "ja": "きみが死ぬまで恋をしたい",
+        "en": "I Want to Love You Till Your Dying Day"
+      }
+    }
+  },
+  {
+    "id": "manga:anilist-101131",
+    "medium": "manga",
+    "title": {
+      "zh": "Magus of the Library",
+      "original": "図書館の大魔術師"
+    },
+    "year": 2017,
+    "format": "MANGA",
+    "ids": {
+      "bangumi": 227320,
+      "mal": 110771,
+      "anilist": 101131
+    },
+    "aliases": [
+      "Toshokan no Daimajutsushi",
+      "Magus of the Library",
+      "図書館の大魔術師",
+      "Wielki Strażnik Biblioteki",
+      "Чарівник Бібліотеки",
+      "도서관의 대마법사",
+      "圖書館的大魔法師",
+      "圕の大魔術師"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": {
+      "status": "RELEASING",
+      "volumes": null,
+      "endYear": null
+    },
+    "wikidata": {
+      "id": "Q65252773",
+      "articles": {
+        "ja": "圕の大魔術師",
+        "en": "Magus of the Library"
       }
     }
   },
@@ -13763,7 +14196,6 @@
     "aliases": [
       "SPY×FAMILY",
       "SPY x FAMILY",
-      "SPY×FAMILY",
       "SxF",
       "스파이 패밀리",
       "SPY×FAMILY: WJ Special Extra Mission!!",
@@ -14004,6 +14436,50 @@
       "articles": {
         "ja": null,
         "en": null
+      }
+    }
+  },
+  {
+    "id": "manga:anilist-67707",
+    "medium": "manga",
+    "title": {
+      "zh": "Your Lie in April",
+      "original": "四月は君の嘘"
+    },
+    "year": 2011,
+    "format": "MANGA",
+    "ids": {
+      "bangumi": 61573,
+      "mal": 37707,
+      "anilist": 67707
+    },
+    "aliases": [
+      "Shigatsu wa Kimi no Uso",
+      "Your Lie in April",
+      "四月は君の嘘",
+      "Twoje kwietniowe kłamstwo",
+      "Bugie d'aprile",
+      "Твоя апрельская ложь",
+      "Minciuna ta din aprilie",
+      "Tvá dubnová lež",
+      "Твоя квітнева брехня",
+      "4월은 너의 거짓말",
+      "四月是你的謊言"
+    ],
+    "scores": {
+      "anilist": 8.3
+    },
+    "series": null,
+    "publication": {
+      "status": "FINISHED",
+      "volumes": 11,
+      "endYear": 2015
+    },
+    "wikidata": {
+      "id": "Q11419997",
+      "articles": {
+        "ja": "四月は君の嘘",
+        "en": "Your Lie in April"
       }
     }
   },
@@ -14909,6 +15385,42 @@
     }
   },
   {
+    "id": "manga:bangumi-283417",
+    "medium": "manga",
+    "title": {
+      "zh": "安达与岛村",
+      "original": "安達としまむら"
+    },
+    "year": 2019,
+    "format": "漫画",
+    "ids": {
+      "bangumi": 283417,
+      "mal": 120071,
+      "anilist": 109302
+    },
+    "aliases": [
+      "安达与岛村",
+      "安達としまむら",
+      "安达与岛村"
+    ],
+    "scores": {
+      "bangumi": 8.2
+    },
+    "series": true,
+    "publication": {
+      "status": null,
+      "volumes": null,
+      "endYear": null
+    },
+    "wikidata": {
+      "id": "Q92449737",
+      "articles": {
+        "ja": null,
+        "en": null
+      }
+    }
+  },
+  {
     "id": "manga:bangumi-1687",
     "medium": "manga",
     "title": {
@@ -15104,496 +15616,6 @@
       "articles": {
         "ja": "ひらやすみ",
         "en": "Hirayasumi"
-      }
-    }
-  },
-  {
-    "id": "manga:anilist-94490",
-    "medium": "manga",
-    "title": {
-      "zh": "杀手寓言",
-      "original": "ザ・ファブル"
-    },
-    "year": 2014,
-    "format": "MANGA",
-    "ids": {
-      "bangumi": 161465,
-      "mal": 87844,
-      "anilist": 94490
-    },
-    "aliases": [
-      "The Fable",
-      "ザ・ファブル",
-      "殺手寓言",
-      "杀手寓言",
-      "寓言杀手",
-      "THE FABLE",
-      "The silent-killer is living in this town."
-    ],
-    "scores": {
-      "anilist": 8.4,
-      "bangumi": 8
-    },
-    "series": true,
-    "publication": {
-      "status": "FINISHED",
-      "volumes": 22,
-      "endYear": 2019
-    },
-    "wikidata": {
-      "id": "Q28684028",
-      "articles": {
-        "ja": "ザ・ファブル",
-        "en": "The Fable"
-      }
-    }
-  },
-  {
-    "id": "manga:bangumi-119650",
-    "medium": "manga",
-    "title": {
-      "zh": "妖精森林的小不点",
-      "original": "ハクメイとミコチ"
-    },
-    "year": 2013,
-    "format": "漫画",
-    "ids": {
-      "bangumi": 119650,
-      "mal": 80841,
-      "anilist": 86623
-    },
-    "aliases": [
-      "妖精森林的小不点",
-      "ハクメイとミコチ",
-      "哈库美与米珂琪",
-      "哈库梅伊与蜜珂析"
-    ],
-    "scores": {
-      "bangumi": 8.5,
-      "anilist": 7.9
-    },
-    "series": true,
-    "publication": {
-      "status": null,
-      "volumes": null,
-      "endYear": null
-    },
-    "wikidata": {
-      "id": "Q11326305",
-      "articles": {
-        "ja": "ハクメイとミコチ",
-        "en": "Hakumei and Mikochi"
-      }
-    }
-  },
-  {
-    "id": "manga:anilist-30756",
-    "medium": "manga",
-    "title": {
-      "zh": "Banana Fish",
-      "original": "BANANA FISH"
-    },
-    "year": 1985,
-    "format": "MANGA",
-    "ids": {
-      "bangumi": 48090,
-      "mal": 756,
-      "anilist": 30756
-    },
-    "aliases": [
-      "BANANA FISH",
-      "Banana Fish",
-      "バナナフィッシュ",
-      "바나나 피시"
-    ],
-    "scores": {
-      "anilist": 8.5,
-      "bangumi": 7.9
-    },
-    "series": null,
-    "publication": {
-      "status": "FINISHED",
-      "volumes": 19,
-      "endYear": 1994
-    },
-    "wikidata": {
-      "id": "Q806077",
-      "articles": {
-        "ja": "BANANA FISH",
-        "en": "Banana Fish"
-      }
-    }
-  },
-  {
-    "id": "manga:anilist-136807",
-    "medium": "manga",
-    "title": {
-      "zh": "Look Back",
-      "original": "ルックバック"
-    },
-    "year": 2021,
-    "format": "ONE_SHOT",
-    "ids": {
-      "bangumi": 342254,
-      "mal": 138673,
-      "anilist": 136807
-    },
-    "aliases": [
-      "Look Back",
-      "ルックバック",
-      "驀然回首",
-      "룩 백",
-      "Privind în urmă"
-    ],
-    "scores": {
-      "anilist": 8.3,
-      "bangumi": 8.1
-    },
-    "series": null,
-    "publication": {
-      "status": "FINISHED",
-      "volumes": 1,
-      "endYear": 2021
-    },
-    "wikidata": {
-      "id": "Q107801214",
-      "articles": {
-        "ja": "ルックバック",
-        "en": "Look Back (manga)"
-      }
-    }
-  },
-  {
-    "id": "manga:anilist-41327",
-    "medium": "manga",
-    "title": {
-      "zh": "One Outs",
-      "original": "ワンナウツ"
-    },
-    "year": 1998,
-    "format": "MANGA",
-    "ids": {
-      "bangumi": 36713,
-      "mal": 11327,
-      "anilist": 41327
-    },
-    "aliases": [
-      "One Outs",
-      "ワンナウツ",
-      "ONE OUTS Nobody wins, but I!"
-    ],
-    "scores": {
-      "anilist": 8.3,
-      "bangumi": 8.1
-    },
-    "series": null,
-    "publication": {
-      "status": "FINISHED",
-      "volumes": 20,
-      "endYear": 2009
-    },
-    "wikidata": {
-      "id": "Q1188984",
-      "articles": {
-        "ja": "ONE OUTS",
-        "en": "One Outs"
-      }
-    }
-  },
-  {
-    "id": "manga:anilist-33031",
-    "medium": "manga",
-    "title": {
-      "zh": "Pandora Hearts",
-      "original": "パンドラハーツ"
-    },
-    "year": 2006,
-    "format": "MANGA",
-    "ids": {
-      "bangumi": 6843,
-      "mal": 3031,
-      "anilist": 33031
-    },
-    "aliases": [
-      "Pandora Hearts",
-      "パンドラハーツ",
-      "PandoraHearts",
-      "Pandora Hearts Pilot",
-      "Сердца Пандоры",
-      "Серця Пандори"
-    ],
-    "scores": {
-      "anilist": 8.5,
-      "bangumi": 7.9
-    },
-    "series": null,
-    "publication": {
-      "status": "FINISHED",
-      "volumes": 24,
-      "endYear": 2015
-    },
-    "wikidata": {
-      "id": "Q868899",
-      "articles": {
-        "ja": "PandoraHearts",
-        "en": "Pandora Hearts"
-      }
-    }
-  },
-  {
-    "id": "manga:anilist-30745",
-    "medium": "manga",
-    "title": {
-      "zh": "Pluto",
-      "original": "PLUTO"
-    },
-    "year": 2003,
-    "format": "MANGA",
-    "ids": {
-      "bangumi": 2140,
-      "mal": 745,
-      "anilist": 30745
-    },
-    "aliases": [
-      "PLUTO",
-      "Pluto",
-      "プルートウ",
-      "Pluto: Urasawa x Tezuka",
-      "PLUTO冥王",
-      "플루토"
-    ],
-    "scores": {
-      "anilist": 8.5,
-      "bangumi": 7.9
-    },
-    "series": null,
-    "publication": {
-      "status": "FINISHED",
-      "volumes": 8,
-      "endYear": 2009
-    },
-    "wikidata": {
-      "id": "Q1197216",
-      "articles": {
-        "ja": "PLUTO",
-        "en": "Pluto: Urasawa x Tezuka"
-      }
-    }
-  },
-  {
-    "id": "manga:anilist-33299",
-    "medium": "manga",
-    "title": {
-      "zh": "Spice & Wolf",
-      "original": "狼と香辛料"
-    },
-    "year": 2007,
-    "format": "MANGA",
-    "ids": {
-      "bangumi": 38379,
-      "mal": 3299,
-      "anilist": 33299
-    },
-    "aliases": [
-      "Ookami to Koushinryou",
-      "Spice & Wolf",
-      "狼と香辛料",
-      "Okami to Koshinryo",
-      "Spice and Wolf",
-      "Волчица и пряности",
-      "狼與辛香料"
-    ],
-    "scores": {
-      "anilist": 8.3,
-      "bangumi": 8.1
-    },
-    "series": null,
-    "publication": {
-      "status": "FINISHED",
-      "volumes": 16,
-      "endYear": 2017
-    },
-    "wikidata": {
-      "id": "Q89304508",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "manga:anilist-30704",
-    "medium": "manga",
-    "title": {
-      "zh": "Trigun Maximum",
-      "original": "トライガン・マキシマム"
-    },
-    "year": 1997,
-    "format": "MANGA",
-    "ids": {
-      "bangumi": 10764,
-      "mal": 704,
-      "anilist": 30704
-    },
-    "aliases": [
-      "Trigun Maximum",
-      "トライガン・マキシマム",
-      "Wolfwood Spin Off - Freed Bird"
-    ],
-    "scores": {
-      "anilist": 8.3,
-      "bangumi": 8.1
-    },
-    "series": null,
-    "publication": {
-      "status": "FINISHED",
-      "volumes": 14,
-      "endYear": 2007
-    },
-    "wikidata": {
-      "id": "Q3539158",
-      "articles": {
-        "ja": null,
-        "en": null
-      }
-    }
-  },
-  {
-    "id": "manga:anilist-130158",
-    "medium": "manga",
-    "title": {
-      "zh": "Murderous Lewellyn’s Candlelit Dinner",
-      "original": "살인마 르웰린 씨의 낭만적인 정찬"
-    },
-    "year": 2020,
-    "format": "MANGA",
-    "ids": {
-      "bangumi": null,
-      "mal": 162158,
-      "anilist": 130158
-    },
-    "aliases": [
-      "Sarinma Lewellyn-ssi-ui Nangmanjeogin Jeongchan",
-      "Murderous Lewellyn’s Candlelit Dinner",
-      "살인마 르웰린 씨의 낭만적인 정찬",
-      "Murderer Lewellyn's Enchanting Dinner Invitation",
-      "殺人鬼ルウェリン氏のロマンチックな晩餐",
-      "殺人魔盧埃林先生的浪漫晚餐"
-    ],
-    "scores": {
-      "anilist": 8.2
-    },
-    "series": null,
-    "publication": {
-      "status": "FINISHED",
-      "volumes": 6,
-      "endYear": 2022
-    },
-    "wikidata": null
-  },
-  {
-    "id": "manga:bangumi-52968",
-    "medium": "manga",
-    "title": {
-      "zh": "JoJo的奇妙冒险 第四部 不灭钻石",
-      "original": "ジョジョの奇妙な冒険 Part4『ダイヤモンドは砕けない』"
-    },
-    "year": 1992,
-    "format": "漫画",
-    "ids": {
-      "bangumi": 52968,
-      "mal": null,
-      "anilist": null
-    },
-    "aliases": [
-      "JoJo的奇妙冒险 第四部 不灭钻石",
-      "ジョジョの奇妙な冒険 Part4『ダイヤモンドは砕けない』",
-      "JoJo冒险野郎 第四部 不灭钻石",
-      "乔乔的奇妙冒险 第四部 不灭钻石",
-      "Diamond is not Crash",
-      "Diamond is unbreakable"
-    ],
-    "scores": {
-      "bangumi": 8.2
-    },
-    "series": true,
-    "publication": {
-      "status": null,
-      "volumes": 19,
-      "endYear": null
-    },
-    "wikidata": null
-  },
-  {
-    "id": "manga:bangumi-38855",
-    "medium": "manga",
-    "title": {
-      "zh": "剑豪生死斗",
-      "original": "シグルイ"
-    },
-    "year": 2004,
-    "format": "漫画",
-    "ids": {
-      "bangumi": 38855,
-      "mal": 3868,
-      "anilist": 33868
-    },
-    "aliases": [
-      "剑豪生死斗",
-      "シグルイ",
-      "死狂"
-    ],
-    "scores": {
-      "bangumi": 8.5,
-      "anilist": 7.8
-    },
-    "series": true,
-    "publication": {
-      "status": null,
-      "volumes": 15,
-      "endYear": null
-    },
-    "wikidata": {
-      "id": "Q2535807",
-      "articles": {
-        "ja": "シグルイ",
-        "en": "Shigurui"
-      }
-    }
-  },
-  {
-    "id": "manga:bangumi-38172",
-    "medium": "manga",
-    "title": {
-      "zh": "相聚一刻",
-      "original": "めぞん一刻"
-    },
-    "year": 1982,
-    "format": "漫画",
-    "ids": {
-      "bangumi": 38172,
-      "mal": 688,
-      "anilist": 30688
-    },
-    "aliases": [
-      "相聚一刻",
-      "めぞん一刻"
-    ],
-    "scores": {
-      "bangumi": 8.3,
-      "anilist": 8
-    },
-    "series": true,
-    "publication": {
-      "status": null,
-      "volumes": 15,
-      "endYear": null
-    },
-    "wikidata": {
-      "id": "Q862351",
-      "articles": {
-        "ja": "めぞん一刻",
-        "en": "Maison Ikkoku"
       }
     }
   }
