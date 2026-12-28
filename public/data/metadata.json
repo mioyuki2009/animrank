@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:17:51.798Z",
+  "generatedAt": "2026-12-28T11:28:45.417Z",
   "algorithmVersion": "1.1.0",
   "minimumSources": 1,
   "staleAfterDays": 14,
@@ -18,7 +18,7 @@
       "anime:mal": "error",
       "anime:bangumi": "ok",
       "anime:wikidata": "ok",
-      "anime:anilist-resolver": "error",
+      "anime:anilist-resolver": "partial",
       "anime:bangumi-resolver": "ok",
       "manga:anilist": "ok",
       "manga:mal": "error",
@@ -27,11 +27,11 @@
       "manga:anilist-resolver": "error",
       "manga:bangumi-resolver": "ok"
     },
-    "discoveryErrors": 6,
+    "discoveryErrors": 5,
     "mappingsAdded": {
-      "wikidata": 192,
-      "anilist": 0,
-      "bangumi": 114
+      "wikidata": 206,
+      "anilist": 3,
+      "bangumi": 109
     }
   },
   "commercial": {
@@ -55,7 +55,7 @@
       },
       "mangaWiki": {
         "status": "ok",
-        "received": 30,
+        "received": 31,
         "message": null
       },
       "animeWiki": {
@@ -77,40 +77,40 @@
     "inheritedEditions": 0,
     "coverage": {
       "anime": 91,
-      "manga": 120
+      "manga": 121
     }
   },
   "covers": {
     "available": 400,
-    "downloaded": 62,
-    "reused": 338,
+    "downloaded": 76,
+    "reused": 324,
     "failed": 0,
     "missing": 0,
-    "removed": 62
+    "removed": 76
   },
   "sources": {
     "bangumi": {
       "status": "ok",
       "via": "catalog discovery + Bangumi API v0",
-      "received": 341,
+      "received": 340,
       "errors": 0,
-      "lastSuccessAt": "2026-12-27T10:17:33.574Z",
+      "lastSuccessAt": "2026-12-28T11:28:28.964Z",
       "message": null
     },
     "mal": {
       "status": "error",
       "via": "Jikan (MAL mirror)",
       "received": 0,
-      "errors": 349,
+      "errors": 350,
       "lastSuccessAt": "2026-10-03T09:08:33.849Z",
       "message": "anime: page 1: Network error while fetching https://api.jikan.moe/v4/top/anime?limit=25&page=1"
     },
     "anilist": {
       "status": "ok",
       "via": "catalog discovery + AniList GraphQL API",
-      "received": 349,
+      "received": 351,
       "errors": 0,
-      "lastSuccessAt": "2026-12-27T10:16:53.384Z",
+      "lastSuccessAt": "2026-12-28T11:28:15.964Z",
       "message": null
     }
   }
