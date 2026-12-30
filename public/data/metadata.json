@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:58:53.379Z",
+  "generatedAt": "2026-12-30T10:45:30.948Z",
   "algorithmVersion": "1.1.0",
   "minimumSources": 1,
   "staleAfterDays": 14,
@@ -18,7 +18,7 @@
       "anime:mal": "error",
       "anime:bangumi": "ok",
       "anime:wikidata": "ok",
-      "anime:anilist-resolver": "error",
+      "anime:anilist-resolver": "partial",
       "anime:bangumi-resolver": "ok",
       "manga:anilist": "ok",
       "manga:mal": "error",
@@ -27,11 +27,11 @@
       "manga:anilist-resolver": "error",
       "manga:bangumi-resolver": "ok"
     },
-    "discoveryErrors": 6,
+    "discoveryErrors": 5,
     "mappingsAdded": {
-      "wikidata": 196,
-      "anilist": 0,
-      "bangumi": 102
+      "wikidata": 209,
+      "anilist": 3,
+      "bangumi": 107
     }
   },
   "commercial": {
@@ -71,13 +71,13 @@
       "animeAnnual": {
         "status": "error",
         "received": 0,
-        "message": "Network error while fetching https://archive.org/wayback/available?url=https%3A%2F%2Fw.atwiki.jp%2Fwallofmasterpieces%2Fpages%2F21.html"
+        "message": "Unable to fetch https://web.archive.org/web/20260203074932id_/https://w.atwiki.jp/wallofmasterpieces/pages/21.html: 429 Too Many Requests"
       }
     },
     "inheritedEditions": 0,
     "coverage": {
       "anime": 91,
-      "manga": 122
+      "manga": 123
     }
   },
   "covers": {
@@ -94,23 +94,23 @@
       "via": "catalog discovery + Bangumi API v0",
       "received": 339,
       "errors": 0,
-      "lastSuccessAt": "2026-12-29T10:58:39.785Z",
+      "lastSuccessAt": "2026-12-30T10:45:10.792Z",
       "message": null
     },
     "mal": {
       "status": "error",
       "via": "Jikan (MAL mirror)",
       "received": 0,
-      "errors": 348,
+      "errors": 350,
       "lastSuccessAt": "2026-10-03T09:08:33.849Z",
       "message": "anime: page 1: Network error while fetching https://api.jikan.moe/v4/top/anime?limit=25&page=1"
     },
     "anilist": {
       "status": "ok",
       "via": "catalog discovery + AniList GraphQL API",
-      "received": 348,
+      "received": 351,
       "errors": 0,
-      "lastSuccessAt": "2026-12-29T10:58:00.351Z",
+      "lastSuccessAt": "2026-12-30T10:44:41.654Z",
       "message": null
     }
   }
